@@ -55,27 +55,31 @@ class LinkedInScraper:
         self.page.click("body")
 
     
-    def scroll(self):
+    # def scroll(self):
 
-        self.page.keyboard.press("PageDown")
-        self.page.keyboard.press("ArrowUp")
-        self.page.keyboard.press("ArrowUp")
-        self.page.keyboard.press("ArrowUp")
-        self.page.keyboard.press("ArrowUp")
-        self.page.wait_for_timeout(2000)
+    #     self.page.keyboard.press("PageDown")
+    #     self.page.keyboard.press("ArrowUp")
+    #     self.page.keyboard.press("ArrowUp")
+    #     self.page.keyboard.press("ArrowUp")
+    #     self.page.keyboard.press("ArrowUp")
+    #     self.page.wait_for_timeout(2000)
         
 
-    def capture_experiene(self,profile_id):
+    def capture_experience(self, profile_id, profile_url):
 
-        
+        experience_url = profile_url.rstrip("/") + "/details/experience/"
 
-        filename = f"screenshots/experience/{profile_id}.png"
-
-        self.page.screenshot(
-            path = filename
+        self.page.goto(
+            experience_url,
+            wait_until="domcontentloaded",
+            timeout=60000
         )
 
-        print("Experience Screenshot Saved")
+        self.page.wait_for_timeout(3000)
+
+        self.page.screenshot(
+            path=f"screenshots/experience/{profile_id}.png"
+        )
         
     
 

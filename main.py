@@ -13,10 +13,8 @@ for i in range(1,6):
     scan = profiles[i]
     scraper.open_profile(scan["Linkedin"])
     scraper.capture_top(i)
-    scraper.scroll()
+    time.sleep(5)
+    scraper.capture_experience(i,scan["Linkedin"])
     time.sleep(2)
-    scraper.scroll()
-    time.sleep(2)
-    scraper.capture_experiene(i)
     
 scraper.close()
