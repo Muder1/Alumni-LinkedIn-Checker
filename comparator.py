@@ -8,7 +8,7 @@ def normalize(value):
     
     value = value.lower().strip()
     value = re.sub(r"[^\w\s]","",value)
-    value = re.sub(r"\s+","",value)
+    value = re.sub(r"\s+"," ",value)
 
     return value
 

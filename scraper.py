@@ -52,17 +52,7 @@ class LinkedInScraper:
 
         print("Top Screenshot Saved")
 
-        self.page.click("body")
-
-    
-    # def scroll(self):
-
-    #     self.page.keyboard.press("PageDown")
-    #     self.page.keyboard.press("ArrowUp")
-    #     self.page.keyboard.press("ArrowUp")
-    #     self.page.keyboard.press("ArrowUp")
-    #     self.page.keyboard.press("ArrowUp")
-    #     self.page.wait_for_timeout(2000)
+        return filename
         
 
     def capture_experience(self, profile_id, profile_url):
@@ -77,11 +67,15 @@ class LinkedInScraper:
 
         self.page.wait_for_timeout(3000)
 
+        filename = f"screenshots/experience/{profile_id}.png"
+
         self.page.screenshot(
             path=f"screenshots/experience/{profile_id}.png"
         )
-        
-    
+
+        print("Experience Screenshot Saved")
+
+        return filename
 
     def close(self):
 
@@ -89,3 +83,19 @@ class LinkedInScraper:
         self.playwright.stop()
 
         print("Browser Closed")
+    
+    def capture_profile(self, profile_id, profile_url):
+
+        try:
+            
+            self.open_profile(profile_url)
+
+            top = self.capture_top(profile_id)
+
+            experience = self.capture_experience(profile_id, profile_url)
+
+            return top, experience
+        
+        except Exception as e:
+            print(e)
+            return None, None

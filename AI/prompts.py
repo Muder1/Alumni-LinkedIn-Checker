@@ -1,23 +1,76 @@
 EXTRACTION_PROMPT = """
-You are extracting structured information from two LinkedIn screenshots.
+You are an expert at extracting structured information from LinkedIn profile screenshots.
 
-Screenshot 1
-- Top section of the LinkedIn profile.
+You will receive TWO screenshots:
 
-Screenshot 2
-- Experience page.
+1. Top section of a LinkedIn profile.
+2. Experience section of the same LinkedIn profile.
 
-Your task is to extract ONLY the CURRENT employment information.
+Extract ONLY information related to the CURRENT employment.
+
+Field definitions:
+
+• company
+    The organization where the person currently works.
+
+• job_title
+    The person's current designation or role.
+
+• sector
+    The broad industry of the current employer.
+
+    Choose the closest broad category.
+
+    Examples:
+
+    Technology
+    Education
+    Research
+    Finance
+    Healthcare
+    Manufacturing
+    Consulting
+    Government
+    Startup
+    Non-profit
+    Telecommunications
+    Energy
+    Retail
+    Media
+    Automotive
+    Aerospace
+    Pharmaceuticals
+
+    Do NOT return team names, research areas, skills or domains such as:
+    "Quantum Computing", "Machine Learning", "Artificial Intelligence", etc.
+
+    Instead return the employer's industry.
+
+• city
+    Current city.
+
+• state
+    Current state or province.
+
+• country
+    Current country.
+
+• start_date
+    Month and year when the CURRENT role started.
+    Example:
+    Sep 2025
+    Jan 2023
 
 Rules:
 
-1. Company must be the employer of the current role.
-2. Job title must belong to the current role.
-3. Location must be the current profile location.
-4. Start date must be the starting month and year of the current role.
-5. Ignore internships, previous jobs and education unless they are the current role.
-6. Never infer information.
-7. Return null if a field cannot be determined.
-
-Return only the structured response.
+1. Extract ONLY the CURRENT position.
+2. Ignore previous jobs.
+3. Ignore internships unless they are the current role.
+4. Ignore education.
+5. Do not infer information that is not visible.
+6. If a field cannot be determined, return null.
+7. Use the Experience section as the primary source for company, job title and start date.
+8. Use the top profile section as the primary source for city, state and country.
+9. Return concise values only.
+10. Do not include explanations.
 """

@@ -18,24 +18,40 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 class LinkedInInfo(BaseModel):
+
     company: Optional[str] = Field(
         default=None,
-        description="Current employer only"
+        description="Current employer"
     )
 
     job_title: Optional[str] = Field(
         default=None,
-        description="Current job title only"
+        description="Current job title"
     )
 
-    location: Optional[str] = Field(
+    sector: Optional[str] = Field(
         default=None,
-        description="Current location"
+        description="Industry or sector of the current employer (e.g. Technology, Education, Research, Finance, Healthcare, Manufacturing, Consulting, Government, Startup, Non-profit)"
+    )
+
+    city: Optional[str] = Field(
+        default=None,
+        description="Current city"
+    )
+
+    state: Optional[str] = Field(
+        default=None,
+        description="Current state or province"
+    )
+
+    country: Optional[str] = Field(
+        default=None,
+        description="Current country"
     )
 
     start_date: Optional[str] = Field(
         default=None,
-        description="Start date of the current position"
+        description="Month and year when the current role started"
     )
 
 
@@ -65,10 +81,15 @@ def extract_profile(top_image, experience_image):
 
             logger.info("Gemini responded!")
 
-            return response.parsed.model_dump()
+            data = response.parsed.model_dump()
+
+            return {
+                key: (value if value is not None else "")
+                for key, value in data.items()
+            }
 
     except Exception as e:
 
-        print(f"Gemini Error: {e}")
+        logger.exception(f"Gemini Error: {e}")
 
         return None

@@ -19,4 +19,13 @@ sheet = client.open(SHEET_NAME).sheet1
 
 
 def get_profiles():
-    return sheet.get_all_records()
+    
+    records =  sheet.get_all_records()
+    profiles = []
+
+    for index, record in enumerate(records, start=2):
+
+        record["row"] = index
+        profiles.append(record)
+
+    return profiles

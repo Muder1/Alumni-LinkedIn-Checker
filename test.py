@@ -1,8 +1,8 @@
 from AI.extractor import extract_profile
 
 data = extract_profile(
-    "screenshots/top/1.png",
-    "screenshots/experience/1.png"
+    "screenshots/top/5.png",
+    "screenshots/experience/5.png"
 )
 
 if data:
