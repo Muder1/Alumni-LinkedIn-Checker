@@ -1,7 +1,8 @@
-from sheets import get_profiles
+from sheets import get_profiles, update_profile
 from scraper import LinkedInScraper
 import time
 from pipeline import Pipeline
+from config import AUTO_UPDATE
 
 
 def main():
@@ -37,6 +38,7 @@ def main():
 
         else:
 
+
             for field, values in result["changes"].items():
 
                 print(f"\n{field}")
@@ -44,13 +46,11 @@ def main():
                 print("Old :", values["old"])
 
                 print("New :", values["new"])
-
-
-            # update_profile(
-            #     result["row"],
-            #     result["ai_data"],
-            #     result["changes"]
-            # )
+            
+            if AUTO_UPDATE:
+                update_profile(profile, result["ai_data"],result["changes"])
+            else:
+                print("Auto Update Disabled")
 
     finally:
 
