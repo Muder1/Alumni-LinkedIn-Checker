@@ -61,6 +61,14 @@ Field definitions:
     Sep 2025
     Jan 2023
 
+For company:
+- Extract only the organization name.
+- Do not include city, campus, branch, or office location.
+- Example:
+    "CDAC, Noida" -> "CDAC"
+    "Google India" -> "Google"
+    "Indian Institute of Technology Gandhinagar" -> "Indian Institute of Technology Gandhinagar"
+
 Rules:
 
 1. Treat the Experience page as the PRIMARY source for ALL fields.
@@ -73,16 +81,26 @@ Rules:
 9. Return concise values only.
 10. Do not include explanations.
 
-Location Extraction Rules:
+==========================
+LOCATION RULES
+==========================
 
-LOCATION EXTRACTION RULES
+The location represents the person's CURRENT location.
 
-1. Treat city, state, and country as ONE location.
-2. Extract them from the SAME source only.
-3. Never combine city from one source and state/country from another.
-4. If the experience entry explicitly shows a location, extract city, state, and country from that location only.
-5. If the experience entry has no location, use the profile location as a whole (city, state, country together).
-6. If only part of a location is visible (e.g. only city or only state), use smaller entity to find bigger entity. For example, use city to find state and country.
-7. Never infer a state from the employer's name.
-8. Never infer a city from the employer's location.
-"""
+Use the following priority:
+
+1. If the current Experience entry explicitly displays a location, use that.
+2. Otherwise, use the location shown in the Top Profile section.
+
+Treat city, state and country as ONE location.
+
+Rules:
+
+- City, state and country must always come from the SAME displayed location.
+- Never mix location components from different sources.
+- Never infer location from the employer name.
+- Never infer location from company headquarters.
+- If only a city is shown (e.g. "Delhi"), you may derive the corresponding state and country.
+- If only city and country are shown, derive the state only if it is unambiguous.
+- Do not generate inconsistent locations (e.g. City = Delhi, State = Gujarat).
+- Before returning the result, verify that city, state and country describe one real location."""
