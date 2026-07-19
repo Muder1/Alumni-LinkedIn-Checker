@@ -51,15 +51,7 @@ def compare(old_data: Dict, new_data: Dict):
     # Only validate if AI is attempting to change location
     if any(normalize(x) for x in [city, state, country]):
 
-        result = validate_location(city, state, country)
-
-        if result["valid"]:
-            # Canonicalize location
-            new_data["city"] = result["city"]
-            new_data["state"] = result["state"]
-            new_data["country"] = result["country"]
-        else:
-            location_valid = False
+        location_valid = validate_location(city, state, country)
 
     # -----------------------------------------
     # Compare fields
