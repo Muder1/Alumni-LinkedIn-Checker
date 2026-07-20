@@ -1,0 +1,1509 @@
+2026-07-20 16:57:58,234 | INFO | Fetching profiles from Google Sheet...
+2026-07-20 16:57:58,727 | INFO | Loaded 77 profiles.
+2026-07-20 16:57:58,727 | INFO | Starting Chrome...
+2026-07-20 16:58:02,271 | INFO | Chrome started successfully.
+2026-07-20 16:58:02,271 | INFO | ================================================================================
+2026-07-20 16:58:02,271 | INFO | Starting LinkedIn Alumni Scan
+2026-07-20 16:58:02,272 | INFO | Profiles Found : 77
+2026-07-20 16:58:02,272 | INFO | Auto Update    : True
+2026-07-20 16:58:02,272 | INFO | ================================================================================
+2026-07-20 16:58:02,273 | INFO | 
+2026-07-20 16:58:02,274 | INFO | --------------------------------------------------------------------------------
+2026-07-20 16:58:02,274 | INFO | [1/77] Processing Profile
+2026-07-20 16:58:02,274 | INFO | Name      : Ankit Mishra
+2026-07-20 16:58:02,274 | INFO | Roll No   : 23510012
+2026-07-20 16:58:02,274 | INFO | LinkedIn  : 0
+2026-07-20 16:58:02,274 | INFO | --------------------------------------------------------------------------------
+2026-07-20 16:58:02,275 | WARNING | Skipped - No LinkedIn profile.
+2026-07-20 16:58:07,275 | INFO | 
+2026-07-20 16:58:07,276 | INFO | --------------------------------------------------------------------------------
+2026-07-20 16:58:07,276 | INFO | [2/77] Processing Profile
+2026-07-20 16:58:07,276 | INFO | Name      : Bhushan Ravi Kape
+2026-07-20 16:58:07,276 | INFO | Roll No   : 23510024
+2026-07-20 16:58:07,276 | INFO | LinkedIn  : https://www.linkedin.com/in/bhushan-kape-871366365/
+2026-07-20 16:58:07,276 | INFO | --------------------------------------------------------------------------------
+2026-07-20 16:58:07,277 | INFO | Starting pipeline for: Bhushan Ravi Kape
+2026-07-20 16:58:07,277 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 16:58:07,277 | INFO | Opening profile: https://www.linkedin.com/in/bhushan-kape-871366365/
+2026-07-20 16:58:12,491 | INFO | Profile loaded.
+2026-07-20 16:58:13,598 | INFO | Top screenshot saved: screenshots/top/23510024.png
+2026-07-20 16:58:13,598 | INFO | Opening Experience page...
+2026-07-20 16:58:19,933 | INFO | Experience screenshot saved: screenshots/experience/23510024.png
+2026-07-20 16:58:19,933 | INFO | Profile screenshots captured successfully.
+2026-07-20 16:58:19,933 | INFO | Running AI extraction...
+2026-07-20 16:58:19,934 | INFO | Gemini Attempt 1/3
+2026-07-20 16:58:19,934 | ERROR | Gemini extraction failed.
+Traceback (most recent call last):
+  File "D:\Alumni-LinkedIn-Checker\AI\extractor.py", line 58, in extract_profile
+    f"{top_image.name}, {experience_image.name}"
+       ^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'name'
+2026-07-20 16:58:19,936 | WARNING | Gemini returned no data (Attempt 1/3)
+2026-07-20 16:58:24,936 | INFO | Gemini Attempt 2/3
+2026-07-20 16:58:24,937 | ERROR | Gemini extraction failed.
+Traceback (most recent call last):
+  File "D:\Alumni-LinkedIn-Checker\AI\extractor.py", line 58, in extract_profile
+    f"{top_image.name}, {experience_image.name}"
+       ^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'name'
+2026-07-20 16:58:24,938 | WARNING | Gemini returned no data (Attempt 2/3)
+2026-07-20 16:58:29,939 | INFO | Gemini Attempt 3/3
+2026-07-20 16:58:29,940 | ERROR | Gemini extraction failed.
+Traceback (most recent call last):
+  File "D:\Alumni-LinkedIn-Checker\AI\extractor.py", line 58, in extract_profile
+    f"{top_image.name}, {experience_image.name}"
+       ^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'name'
+2026-07-20 16:58:29,941 | WARNING | Gemini returned no data (Attempt 3/3)
+2026-07-20 16:58:29,942 | ERROR | Gemini failed after 3 attempts.
+2026-07-20 16:58:29,942 | ERROR | Pipeline failed.
+2026-07-20 16:58:34,943 | INFO | 
+2026-07-20 16:58:34,944 | INFO | --------------------------------------------------------------------------------
+2026-07-20 16:58:34,944 | INFO | [3/77] Processing Profile
+2026-07-20 16:58:34,944 | INFO | Name      : Bikash Kumar Badatya
+2026-07-20 16:58:34,944 | INFO | Roll No   : 23510025
+2026-07-20 16:58:34,944 | INFO | LinkedIn  : https://www.linkedin.com/in/bikash-kumar-050932202/
+2026-07-20 16:58:34,944 | INFO | --------------------------------------------------------------------------------
+2026-07-20 16:58:34,944 | INFO | Starting pipeline for: Bikash Kumar Badatya
+2026-07-20 16:58:34,944 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 16:58:34,945 | INFO | Opening profile: https://www.linkedin.com/in/bikash-kumar-050932202/
+2026-07-20 16:58:39,303 | INFO | Profile loaded.
+2026-07-20 16:58:44,934 | INFO | Shutting down pipeline...
+2026-07-20 16:58:44,934 | INFO | Closing browser...
+2026-07-20 17:02:51,213 | INFO | Fetching profiles from Google Sheet...
+2026-07-20 17:02:51,619 | INFO | Loaded 77 profiles.
+2026-07-20 17:02:51,619 | INFO | Starting Chrome...
+2026-07-20 17:02:52,226 | INFO | Chrome started successfully.
+2026-07-20 17:02:52,226 | INFO | ================================================================================
+2026-07-20 17:02:52,227 | INFO | Starting LinkedIn Alumni Scan
+2026-07-20 17:02:52,227 | INFO | Profiles Found : 77
+2026-07-20 17:02:52,227 | INFO | Auto Update    : True
+2026-07-20 17:02:52,227 | INFO | ================================================================================
+2026-07-20 17:02:52,227 | INFO | 
+2026-07-20 17:02:52,227 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:02:52,228 | INFO | [1/77] Processing Profile
+2026-07-20 17:02:52,228 | INFO | Name      : Ankit Mishra
+2026-07-20 17:02:52,228 | INFO | Roll No   : 23510012
+2026-07-20 17:02:52,228 | INFO | LinkedIn  : 0
+2026-07-20 17:02:52,228 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:02:52,228 | WARNING | Skipped - No LinkedIn profile.
+2026-07-20 17:02:57,229 | INFO | 
+2026-07-20 17:02:57,229 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:02:57,229 | INFO | [2/77] Processing Profile
+2026-07-20 17:02:57,229 | INFO | Name      : Bhushan Ravi Kape
+2026-07-20 17:02:57,230 | INFO | Roll No   : 23510024
+2026-07-20 17:02:57,230 | INFO | LinkedIn  : https://www.linkedin.com/in/bhushan-kape-871366365/
+2026-07-20 17:02:57,230 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:02:57,230 | INFO | Starting pipeline for: Bhushan Ravi Kape
+2026-07-20 17:02:57,230 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:02:57,231 | INFO | Opening profile: https://www.linkedin.com/in/bhushan-kape-871366365/
+2026-07-20 17:03:02,073 | INFO | Profile loaded.
+2026-07-20 17:03:03,050 | INFO | Top screenshot saved: screenshots/top/23510024.png
+2026-07-20 17:03:03,050 | INFO | Opening Experience page...
+2026-07-20 17:03:09,040 | INFO | Experience screenshot saved: screenshots/experience/23510024.png
+2026-07-20 17:03:09,040 | INFO | Profile screenshots captured successfully.
+2026-07-20 17:03:09,040 | INFO | Running AI extraction...
+2026-07-20 17:03:09,040 | INFO | Gemini Attempt 1/3
+2026-07-20 17:03:09,040 | INFO | Top Screenshot: screenshots/top/23510024.png
+2026-07-20 17:03:09,040 | INFO | Experience Screenshot: screenshots/experience/23510024.png
+2026-07-20 17:03:09,079 | INFO | Sending request to Gemini...
+2026-07-20 17:03:11,902 | INFO | Gemini response received.
+2026-07-20 17:03:11,902 | INFO | AI extraction completed successfully.
+2026-07-20 17:03:11,903 | INFO | AI extraction successful.
+2026-07-20 17:03:11,903 | INFO | Comparing AI data with Google Sheet...
+2026-07-20 17:03:13,849 | INFO | Comparison complete. 1 field(s) changed.
+2026-07-20 17:03:13,850 | INFO | AI DATA
+2026-07-20 17:03:13,850 | INFO | company        : CDAC
+2026-07-20 17:03:13,851 | INFO | job_title      : Quantum Application Engineer
+2026-07-20 17:03:13,851 | INFO | sector         : Research
+2026-07-20 17:03:13,851 | INFO | city           : Noida
+2026-07-20 17:03:13,852 | INFO | state          : Uttar Pradesh
+2026-07-20 17:03:13,852 | INFO | country        : India
+2026-07-20 17:03:13,852 | INFO | start_date     : Sep 2025
+2026-07-20 17:03:13,852 | INFO | 
+2026-07-20 17:03:13,853 | INFO | CHANGES
+2026-07-20 17:03:13,853 | INFO | sector
+2026-07-20 17:03:13,853 | INFO |     Old : Technology
+2026-07-20 17:03:13,853 | INFO |     New : Research
+2026-07-20 17:03:13,854 | INFO | Updating Google Sheet for: Bhushan Ravi Kape
+2026-07-20 17:03:14,772 | INFO | Sector: Technology -> Research
+2026-07-20 17:03:16,070 | INFO | Google Sheet updated successfully for Bhushan Ravi Kape
+2026-07-20 17:03:16,070 | INFO | Google Sheet updated successfully.
+2026-07-20 17:03:21,071 | INFO | 
+2026-07-20 17:03:21,071 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:03:21,071 | INFO | [3/77] Processing Profile
+2026-07-20 17:03:21,071 | INFO | Name      : Bikash Kumar Badatya
+2026-07-20 17:03:21,072 | INFO | Roll No   : 23510025
+2026-07-20 17:03:21,072 | INFO | LinkedIn  : https://www.linkedin.com/in/bikash-kumar-050932202/
+2026-07-20 17:03:21,072 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:03:21,072 | INFO | Starting pipeline for: Bikash Kumar Badatya
+2026-07-20 17:03:21,072 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:03:21,072 | INFO | Opening profile: https://www.linkedin.com/in/bikash-kumar-050932202/
+2026-07-20 17:03:25,920 | INFO | Profile loaded.
+2026-07-20 17:03:27,355 | INFO | Top screenshot saved: screenshots/top/23510025.png
+2026-07-20 17:03:27,355 | INFO | Opening Experience page...
+2026-07-20 17:03:32,480 | INFO | Experience screenshot saved: screenshots/experience/23510025.png
+2026-07-20 17:03:32,480 | INFO | Profile screenshots captured successfully.
+2026-07-20 17:03:32,481 | INFO | Running AI extraction...
+2026-07-20 17:03:32,481 | INFO | Gemini Attempt 1/3
+2026-07-20 17:03:32,481 | INFO | Top Screenshot: screenshots/top/23510025.png
+2026-07-20 17:03:32,481 | INFO | Experience Screenshot: screenshots/experience/23510025.png
+2026-07-20 17:03:32,503 | INFO | Sending request to Gemini...
+2026-07-20 17:03:35,068 | INFO | Gemini response received.
+2026-07-20 17:03:35,069 | INFO | AI extraction completed successfully.
+2026-07-20 17:03:35,071 | INFO | AI extraction successful.
+2026-07-20 17:03:35,071 | INFO | Comparing AI data with Google Sheet...
+2026-07-20 17:03:36,423 | INFO | Comparison complete. 0 field(s) changed.
+2026-07-20 17:03:36,423 | INFO | AI DATA
+2026-07-20 17:03:36,424 | INFO | company        : Apollo Sports
+2026-07-20 17:03:36,424 | INFO | job_title      : Research Specialist- Sports AI & Biomechanics
+2026-07-20 17:03:36,424 | INFO | sector         : Technology
+2026-07-20 17:03:36,424 | INFO | city           : 
+2026-07-20 17:03:36,425 | INFO | state          : 
+2026-07-20 17:03:36,425 | INFO | country        : India
+2026-07-20 17:03:36,425 | INFO | start_date     : Jul 2026
+2026-07-20 17:03:36,425 | INFO | 
+2026-07-20 17:03:36,425 | INFO | CHANGES
+2026-07-20 17:03:36,425 | INFO | No changes detected.
+2026-07-20 17:03:41,426 | INFO | 
+2026-07-20 17:03:41,427 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:03:41,427 | INFO | [4/77] Processing Profile
+2026-07-20 17:03:41,427 | INFO | Name      : Dharam Dev
+2026-07-20 17:03:41,427 | INFO | Roll No   : 23510031
+2026-07-20 17:03:41,427 | INFO | LinkedIn  : https://www.linkedin.com/in/dharam-dev-55507425b/
+2026-07-20 17:03:41,427 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:03:41,428 | INFO | Starting pipeline for: Dharam Dev
+2026-07-20 17:03:41,428 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:03:41,428 | INFO | Opening profile: https://www.linkedin.com/in/dharam-dev-55507425b/
+2026-07-20 17:03:45,787 | INFO | Profile loaded.
+2026-07-20 17:03:46,928 | INFO | Top screenshot saved: screenshots/top/23510031.png
+2026-07-20 17:03:46,928 | INFO | Opening Experience page...
+2026-07-20 17:03:52,188 | INFO | Experience screenshot saved: screenshots/experience/23510031.png
+2026-07-20 17:03:52,188 | INFO | Profile screenshots captured successfully.
+2026-07-20 17:03:52,189 | INFO | Running AI extraction...
+2026-07-20 17:03:52,189 | INFO | Gemini Attempt 1/3
+2026-07-20 17:03:52,189 | INFO | Top Screenshot: screenshots/top/23510031.png
+2026-07-20 17:03:52,189 | INFO | Experience Screenshot: screenshots/experience/23510031.png
+2026-07-20 17:03:52,205 | INFO | Sending request to Gemini...
+2026-07-20 17:03:54,889 | INFO | Gemini response received.
+2026-07-20 17:03:54,889 | INFO | AI extraction completed successfully.
+2026-07-20 17:03:54,891 | INFO | AI extraction successful.
+2026-07-20 17:03:54,891 | INFO | Comparing AI data with Google Sheet...
+2026-07-20 17:03:56,769 | INFO | Comparison complete. 0 field(s) changed.
+2026-07-20 17:03:56,770 | INFO | AI DATA
+2026-07-20 17:03:56,770 | INFO | company        : Indian Institute of Technology Gandhinagar
+2026-07-20 17:03:56,770 | INFO | job_title      : Doctoral Student
+2026-07-20 17:03:56,770 | INFO | sector         : Education
+2026-07-20 17:03:56,770 | INFO | city           : Delhi
+2026-07-20 17:03:56,771 | INFO | state          : Delhi
+2026-07-20 17:03:56,771 | INFO | country        : India
+2026-07-20 17:03:56,771 | INFO | start_date     : Jul 2025
+2026-07-20 17:03:56,771 | INFO | 
+2026-07-20 17:03:56,771 | INFO | CHANGES
+2026-07-20 17:03:56,772 | INFO | No changes detected.
+2026-07-20 17:04:01,772 | INFO | 
+2026-07-20 17:04:01,772 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:04:01,773 | INFO | [5/77] Processing Profile
+2026-07-20 17:04:01,773 | INFO | Name      : Dinesh Patel
+2026-07-20 17:04:01,773 | INFO | Roll No   : 23510032
+2026-07-20 17:04:01,773 | INFO | LinkedIn  : 0
+2026-07-20 17:04:01,773 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:04:01,774 | WARNING | Skipped - No LinkedIn profile.
+2026-07-20 17:04:06,775 | INFO | 
+2026-07-20 17:04:06,775 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:04:06,775 | INFO | [6/77] Processing Profile
+2026-07-20 17:04:06,775 | INFO | Name      : Dipak Kumar
+2026-07-20 17:04:06,777 | INFO | Roll No   : 23510033
+2026-07-20 17:04:06,777 | INFO | LinkedIn  : https://www.linkedin.com/in/dipak-kumar-a52427292?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
+2026-07-20 17:04:06,777 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:04:06,778 | INFO | Starting pipeline for: Dipak Kumar
+2026-07-20 17:04:06,778 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:04:06,778 | INFO | Opening profile: https://www.linkedin.com/in/dipak-kumar-a52427292
+2026-07-20 17:04:11,180 | INFO | Profile loaded.
+2026-07-20 17:04:12,236 | INFO | Top screenshot saved: screenshots/top/23510033.png
+2026-07-20 17:04:12,237 | INFO | Opening Experience page...
+2026-07-20 17:04:17,400 | INFO | Experience screenshot saved: screenshots/experience/23510033.png
+2026-07-20 17:04:17,401 | INFO | Profile screenshots captured successfully.
+2026-07-20 17:04:17,401 | INFO | Running AI extraction...
+2026-07-20 17:04:17,401 | INFO | Gemini Attempt 1/3
+2026-07-20 17:04:17,401 | INFO | Top Screenshot: screenshots/top/23510033.png
+2026-07-20 17:04:17,401 | INFO | Experience Screenshot: screenshots/experience/23510033.png
+2026-07-20 17:04:17,419 | INFO | Sending request to Gemini...
+2026-07-20 17:04:19,942 | INFO | Gemini response received.
+2026-07-20 17:04:19,942 | INFO | AI extraction completed successfully.
+2026-07-20 17:04:19,944 | INFO | AI extraction successful.
+2026-07-20 17:04:19,944 | INFO | Comparing AI data with Google Sheet...
+2026-07-20 17:04:19,944 | INFO | Comparison complete. 0 field(s) changed.
+2026-07-20 17:04:19,944 | INFO | AI DATA
+2026-07-20 17:04:19,945 | INFO | company        : 
+2026-07-20 17:04:19,945 | INFO | job_title      : 
+2026-07-20 17:04:19,945 | INFO | sector         : 
+2026-07-20 17:04:19,945 | INFO | city           : 
+2026-07-20 17:04:19,945 | INFO | state          : 
+2026-07-20 17:04:19,945 | INFO | country        : 
+2026-07-20 17:04:19,945 | INFO | start_date     : 
+2026-07-20 17:04:19,945 | INFO | 
+2026-07-20 17:04:19,946 | INFO | CHANGES
+2026-07-20 17:04:19,946 | INFO | No changes detected.
+2026-07-20 17:04:24,946 | INFO | 
+2026-07-20 17:04:24,946 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:04:24,946 | INFO | [7/77] Processing Profile
+2026-07-20 17:04:24,947 | INFO | Name      : Mishra Gauravshankar Pramodkumar Sunita
+2026-07-20 17:04:24,947 | INFO | Roll No   : 23510039
+2026-07-20 17:04:24,947 | INFO | LinkedIn  : 0
+2026-07-20 17:04:24,947 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:04:24,947 | WARNING | Skipped - No LinkedIn profile.
+2026-07-20 17:04:29,948 | INFO | 
+2026-07-20 17:04:29,949 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:04:29,949 | INFO | [8/77] Processing Profile
+2026-07-20 17:04:29,949 | INFO | Name      : Hritik
+2026-07-20 17:04:29,950 | INFO | Roll No   : 23510045
+2026-07-20 17:04:29,950 | INFO | LinkedIn  : 0
+2026-07-20 17:04:29,951 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:04:29,951 | WARNING | Skipped - No LinkedIn profile.
+2026-07-20 17:04:34,952 | INFO | 
+2026-07-20 17:04:34,953 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:04:34,953 | INFO | [9/77] Processing Profile
+2026-07-20 17:04:34,954 | INFO | Name      : Savla Jainam Lakhamshi Sushila
+2026-07-20 17:04:34,954 | INFO | Roll No   : 23510046
+2026-07-20 17:04:34,955 | INFO | LinkedIn  : https://www.linkedin.com/in/jainam-savla-9a46b6157/
+2026-07-20 17:04:34,955 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:04:34,956 | INFO | Starting pipeline for: Savla Jainam Lakhamshi Sushila
+2026-07-20 17:04:34,956 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:04:34,956 | INFO | Opening profile: https://www.linkedin.com/in/jainam-savla-9a46b6157/
+2026-07-20 17:04:39,335 | INFO | Profile loaded.
+2026-07-20 17:04:40,362 | INFO | Top screenshot saved: screenshots/top/23510046.png
+2026-07-20 17:04:40,362 | INFO | Opening Experience page...
+2026-07-20 17:04:45,473 | INFO | Experience screenshot saved: screenshots/experience/23510046.png
+2026-07-20 17:04:45,473 | INFO | Profile screenshots captured successfully.
+2026-07-20 17:04:45,474 | INFO | Running AI extraction...
+2026-07-20 17:04:45,474 | INFO | Gemini Attempt 1/3
+2026-07-20 17:04:45,474 | INFO | Top Screenshot: screenshots/top/23510046.png
+2026-07-20 17:04:45,474 | INFO | Experience Screenshot: screenshots/experience/23510046.png
+2026-07-20 17:04:45,495 | INFO | Sending request to Gemini...
+2026-07-20 17:04:47,837 | INFO | Gemini response received.
+2026-07-20 17:04:47,837 | INFO | AI extraction completed successfully.
+2026-07-20 17:04:47,839 | INFO | AI extraction successful.
+2026-07-20 17:04:47,839 | INFO | Comparing AI data with Google Sheet...
+2026-07-20 17:04:49,731 | INFO | Comparison complete. 0 field(s) changed.
+2026-07-20 17:04:49,732 | INFO | AI DATA
+2026-07-20 17:04:49,732 | INFO | company        : Indian Institute of Technology Gandhinagar
+2026-07-20 17:04:49,732 | INFO | job_title      : Senior Student
+2026-07-20 17:04:49,732 | INFO | sector         : Education
+2026-07-20 17:04:49,733 | INFO | city           : Mumbai
+2026-07-20 17:04:49,733 | INFO | state          : Maharashtra
+2026-07-20 17:04:49,733 | INFO | country        : India
+2026-07-20 17:04:49,733 | INFO | start_date     : Dec 2024
+2026-07-20 17:04:49,733 | INFO | 
+2026-07-20 17:04:49,734 | INFO | CHANGES
+2026-07-20 17:04:49,734 | INFO | No changes detected.
+2026-07-20 17:04:54,735 | INFO | 
+2026-07-20 17:04:54,735 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:04:54,735 | INFO | [10/77] Processing Profile
+2026-07-20 17:04:54,735 | INFO | Name      : Makvana Jaydeep Nanjibhai
+2026-07-20 17:04:54,735 | INFO | Roll No   : 23510049
+2026-07-20 17:04:54,736 | INFO | LinkedIn  : 0
+2026-07-20 17:04:54,736 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:04:54,736 | WARNING | Skipped - No LinkedIn profile.
+2026-07-20 17:04:59,737 | INFO | 
+2026-07-20 17:04:59,739 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:04:59,739 | INFO | [11/77] Processing Profile
+2026-07-20 17:04:59,740 | INFO | Name      : Jitendra Vallabh
+2026-07-20 17:04:59,740 | INFO | Roll No   : 23510051
+2026-07-20 17:04:59,741 | INFO | LinkedIn  : https://www.linkedin.com/in/jitendra-vallabh-ba7aa9308/
+2026-07-20 17:04:59,741 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:04:59,741 | INFO | Starting pipeline for: Jitendra Vallabh
+2026-07-20 17:04:59,741 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:04:59,742 | INFO | Opening profile: https://www.linkedin.com/in/jitendra-vallabh-ba7aa9308/
+2026-07-20 17:05:04,002 | INFO | Profile loaded.
+2026-07-20 17:05:04,909 | INFO | Top screenshot saved: screenshots/top/23510051.png
+2026-07-20 17:05:04,909 | INFO | Opening Experience page...
+2026-07-20 17:05:09,785 | INFO | Experience screenshot saved: screenshots/experience/23510051.png
+2026-07-20 17:05:09,786 | INFO | Profile screenshots captured successfully.
+2026-07-20 17:05:09,786 | INFO | Running AI extraction...
+2026-07-20 17:05:09,786 | INFO | Gemini Attempt 1/3
+2026-07-20 17:05:09,786 | INFO | Top Screenshot: screenshots/top/23510051.png
+2026-07-20 17:05:09,786 | INFO | Experience Screenshot: screenshots/experience/23510051.png
+2026-07-20 17:05:09,805 | INFO | Sending request to Gemini...
+2026-07-20 17:05:12,478 | INFO | Gemini response received.
+2026-07-20 17:05:12,478 | INFO | AI extraction completed successfully.
+2026-07-20 17:05:12,480 | INFO | AI extraction successful.
+2026-07-20 17:05:12,481 | INFO | Comparing AI data with Google Sheet...
+2026-07-20 17:05:12,481 | INFO | Comparison complete. 0 field(s) changed.
+2026-07-20 17:05:12,481 | INFO | AI DATA
+2026-07-20 17:05:12,482 | INFO | company        : 
+2026-07-20 17:05:12,482 | INFO | job_title      : 
+2026-07-20 17:05:12,482 | INFO | sector         : 
+2026-07-20 17:05:12,482 | INFO | city           : 
+2026-07-20 17:05:12,482 | INFO | state          : 
+2026-07-20 17:05:12,482 | INFO | country        : 
+2026-07-20 17:05:12,483 | INFO | start_date     : 
+2026-07-20 17:05:12,483 | INFO | 
+2026-07-20 17:05:12,483 | INFO | CHANGES
+2026-07-20 17:05:12,483 | INFO | No changes detected.
+2026-07-20 17:05:17,484 | INFO | 
+2026-07-20 17:05:17,484 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:05:17,485 | INFO | [12/77] Processing Profile
+2026-07-20 17:05:17,486 | INFO | Name      : Kartikey Garkhal
+2026-07-20 17:05:17,486 | INFO | Roll No   : 23510053
+2026-07-20 17:05:17,486 | INFO | LinkedIn  : https://www.linkedin.com/in/kartikey-garkhal-4907822a0/
+2026-07-20 17:05:17,486 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:05:17,486 | INFO | Starting pipeline for: Kartikey Garkhal
+2026-07-20 17:05:17,486 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:05:17,486 | INFO | Opening profile: https://www.linkedin.com/in/kartikey-garkhal-4907822a0/
+2026-07-20 17:05:21,782 | INFO | Profile loaded.
+2026-07-20 17:05:22,797 | INFO | Top screenshot saved: screenshots/top/23510053.png
+2026-07-20 17:05:22,797 | INFO | Opening Experience page...
+2026-07-20 17:05:27,681 | INFO | Experience screenshot saved: screenshots/experience/23510053.png
+2026-07-20 17:05:27,681 | INFO | Profile screenshots captured successfully.
+2026-07-20 17:05:27,681 | INFO | Running AI extraction...
+2026-07-20 17:05:27,681 | INFO | Gemini Attempt 1/3
+2026-07-20 17:05:27,681 | INFO | Top Screenshot: screenshots/top/23510053.png
+2026-07-20 17:05:27,681 | INFO | Experience Screenshot: screenshots/experience/23510053.png
+2026-07-20 17:05:27,694 | INFO | Sending request to Gemini...
+2026-07-20 17:05:30,122 | INFO | Gemini response received.
+2026-07-20 17:05:30,122 | INFO | AI extraction completed successfully.
+2026-07-20 17:05:30,124 | INFO | AI extraction successful.
+2026-07-20 17:05:30,124 | INFO | Comparing AI data with Google Sheet...
+2026-07-20 17:05:30,124 | INFO | Comparison complete. 0 field(s) changed.
+2026-07-20 17:05:30,124 | INFO | AI DATA
+2026-07-20 17:05:30,124 | INFO | company        : 
+2026-07-20 17:05:30,124 | INFO | job_title      : 
+2026-07-20 17:05:30,124 | INFO | sector         : 
+2026-07-20 17:05:30,125 | INFO | city           : 
+2026-07-20 17:05:30,125 | INFO | state          : 
+2026-07-20 17:05:30,125 | INFO | country        : 
+2026-07-20 17:05:30,125 | INFO | start_date     : 
+2026-07-20 17:05:30,125 | INFO | 
+2026-07-20 17:05:30,126 | INFO | CHANGES
+2026-07-20 17:05:30,126 | INFO | No changes detected.
+2026-07-20 17:05:35,126 | INFO | 
+2026-07-20 17:05:35,127 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:05:35,127 | INFO | [13/77] Processing Profile
+2026-07-20 17:05:35,128 | INFO | Name      : Mohit Kumar
+2026-07-20 17:05:35,128 | INFO | Roll No   : 23510070
+2026-07-20 17:05:35,128 | INFO | LinkedIn  : https://www.linkedin.com/in/mohit-kumar-3307951a5?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
+2026-07-20 17:05:35,129 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:05:35,129 | INFO | Starting pipeline for: Mohit Kumar
+2026-07-20 17:05:35,129 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:05:35,129 | INFO | Opening profile: https://www.linkedin.com/in/mohit-kumar-3307951a5
+2026-07-20 17:05:39,451 | INFO | Profile loaded.
+2026-07-20 17:05:40,372 | INFO | Top screenshot saved: screenshots/top/23510070.png
+2026-07-20 17:05:40,372 | INFO | Opening Experience page...
+2026-07-20 17:05:45,263 | INFO | Experience screenshot saved: screenshots/experience/23510070.png
+2026-07-20 17:05:45,264 | INFO | Profile screenshots captured successfully.
+2026-07-20 17:05:45,264 | INFO | Running AI extraction...
+2026-07-20 17:05:45,264 | INFO | Gemini Attempt 1/3
+2026-07-20 17:05:45,264 | INFO | Top Screenshot: screenshots/top/23510070.png
+2026-07-20 17:05:45,264 | INFO | Experience Screenshot: screenshots/experience/23510070.png
+2026-07-20 17:05:45,289 | INFO | Sending request to Gemini...
+2026-07-20 17:05:47,503 | INFO | Gemini response received.
+2026-07-20 17:05:47,503 | INFO | AI extraction completed successfully.
+2026-07-20 17:05:47,505 | INFO | AI extraction successful.
+2026-07-20 17:05:47,505 | INFO | Comparing AI data with Google Sheet...
+2026-07-20 17:05:49,050 | INFO | Comparison complete. 0 field(s) changed.
+2026-07-20 17:05:49,051 | INFO | AI DATA
+2026-07-20 17:05:49,051 | INFO | company        : 
+2026-07-20 17:05:49,051 | INFO | job_title      : 
+2026-07-20 17:05:49,052 | INFO | sector         : 
+2026-07-20 17:05:49,052 | INFO | city           : Hanumangarh
+2026-07-20 17:05:49,052 | INFO | state          : Rajasthan
+2026-07-20 17:05:49,052 | INFO | country        : India
+2026-07-20 17:05:49,052 | INFO | start_date     : 
+2026-07-20 17:05:49,052 | INFO | 
+2026-07-20 17:05:49,052 | INFO | CHANGES
+2026-07-20 17:05:49,053 | INFO | No changes detected.
+2026-07-20 17:05:54,053 | INFO | 
+2026-07-20 17:05:54,054 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:05:54,055 | INFO | [14/77] Processing Profile
+2026-07-20 17:05:54,055 | INFO | Name      : Pranav S S
+2026-07-20 17:05:54,055 | INFO | Roll No   : 23510082
+2026-07-20 17:05:54,055 | INFO | LinkedIn  : https://www.linkedin.com/in/pranavss02/
+2026-07-20 17:05:54,055 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:05:54,055 | INFO | Starting pipeline for: Pranav S S
+2026-07-20 17:05:54,056 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:05:54,056 | INFO | Opening profile: https://www.linkedin.com/in/pranavss02/
+2026-07-20 17:05:58,331 | INFO | Profile loaded.
+2026-07-20 17:05:59,484 | INFO | Top screenshot saved: screenshots/top/23510082.png
+2026-07-20 17:05:59,484 | INFO | Opening Experience page...
+2026-07-20 17:06:05,011 | INFO | Experience screenshot saved: screenshots/experience/23510082.png
+2026-07-20 17:06:05,012 | INFO | Profile screenshots captured successfully.
+2026-07-20 17:06:05,012 | INFO | Running AI extraction...
+2026-07-20 17:06:05,012 | INFO | Gemini Attempt 1/3
+2026-07-20 17:06:05,012 | INFO | Top Screenshot: screenshots/top/23510082.png
+2026-07-20 17:06:05,012 | INFO | Experience Screenshot: screenshots/experience/23510082.png
+2026-07-20 17:06:05,032 | INFO | Sending request to Gemini...
+2026-07-20 17:06:07,224 | INFO | Gemini response received.
+2026-07-20 17:06:07,224 | INFO | AI extraction completed successfully.
+2026-07-20 17:06:07,226 | INFO | AI extraction successful.
+2026-07-20 17:06:07,226 | INFO | Comparing AI data with Google Sheet...
+2026-07-20 17:06:08,542 | INFO | Comparison complete. 3 field(s) changed.
+2026-07-20 17:06:08,542 | INFO | AI DATA
+2026-07-20 17:06:08,542 | INFO | company        : 
+2026-07-20 17:06:08,543 | INFO | job_title      : 
+2026-07-20 17:06:08,543 | INFO | sector         : 
+2026-07-20 17:06:08,543 | INFO | city           : Gandhinagar
+2026-07-20 17:06:08,544 | INFO | state          : Gujarat
+2026-07-20 17:06:08,544 | INFO | country        : India
+2026-07-20 17:06:08,544 | INFO | start_date     : 
+2026-07-20 17:06:08,545 | INFO | 
+2026-07-20 17:06:08,545 | INFO | CHANGES
+2026-07-20 17:06:08,546 | INFO | city
+2026-07-20 17:06:08,546 | INFO |     Old : 0
+2026-07-20 17:06:08,546 | INFO |     New : Gandhinagar
+2026-07-20 17:06:08,546 | INFO | state
+2026-07-20 17:06:08,546 | INFO |     Old : 0
+2026-07-20 17:06:08,547 | INFO |     New : Gujarat
+2026-07-20 17:06:08,547 | INFO | country
+2026-07-20 17:06:08,547 | INFO |     Old : 0
+2026-07-20 17:06:08,547 | INFO |     New : India
+2026-07-20 17:06:08,548 | INFO | Updating Google Sheet for: Pranav S S
+2026-07-20 17:06:09,417 | INFO | City: 0 -> Gandhinagar
+2026-07-20 17:06:09,814 | INFO | State/ Province: 0 -> Gujarat
+2026-07-20 17:06:10,198 | INFO | Country: 0 -> India
+2026-07-20 17:06:11,553 | INFO | Google Sheet updated successfully for Pranav S S
+2026-07-20 17:06:11,554 | INFO | Google Sheet updated successfully.
+2026-07-20 17:06:16,554 | INFO | 
+2026-07-20 17:06:16,555 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:06:16,555 | INFO | [15/77] Processing Profile
+2026-07-20 17:06:16,555 | INFO | Name      : Pritam
+2026-07-20 17:06:16,555 | INFO | Roll No   : 23510087
+2026-07-20 17:06:16,555 | INFO | LinkedIn  : 0
+2026-07-20 17:06:16,556 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:06:16,556 | WARNING | Skipped - No LinkedIn profile.
+2026-07-20 17:06:21,556 | INFO | 
+2026-07-20 17:06:21,557 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:06:21,557 | INFO | [16/77] Processing Profile
+2026-07-20 17:06:21,558 | INFO | Name      : Rishabh Khatri
+2026-07-20 17:06:21,559 | INFO | Roll No   : 23510095
+2026-07-20 17:06:21,560 | INFO | LinkedIn  : https://www.linkedin.com/in/rishabh-khatri-705728309/
+2026-07-20 17:06:21,560 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:06:21,560 | INFO | Starting pipeline for: Rishabh Khatri
+2026-07-20 17:06:21,561 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:06:21,561 | INFO | Opening profile: https://www.linkedin.com/in/rishabh-khatri-705728309/
+2026-07-20 17:06:26,027 | INFO | Profile loaded.
+2026-07-20 17:06:27,235 | INFO | Top screenshot saved: screenshots/top/23510095.png
+2026-07-20 17:06:27,236 | INFO | Opening Experience page...
+2026-07-20 17:06:32,593 | INFO | Experience screenshot saved: screenshots/experience/23510095.png
+2026-07-20 17:06:32,593 | INFO | Profile screenshots captured successfully.
+2026-07-20 17:06:32,593 | INFO | Running AI extraction...
+2026-07-20 17:06:32,594 | INFO | Gemini Attempt 1/3
+2026-07-20 17:06:32,594 | INFO | Top Screenshot: screenshots/top/23510095.png
+2026-07-20 17:06:32,594 | INFO | Experience Screenshot: screenshots/experience/23510095.png
+2026-07-20 17:06:32,609 | INFO | Sending request to Gemini...
+2026-07-20 17:06:35,157 | INFO | Gemini response received.
+2026-07-20 17:06:35,157 | INFO | AI extraction completed successfully.
+2026-07-20 17:06:35,159 | INFO | AI extraction successful.
+2026-07-20 17:06:35,159 | INFO | Comparing AI data with Google Sheet...
+2026-07-20 17:06:35,159 | INFO | Comparison complete. 0 field(s) changed.
+2026-07-20 17:06:35,159 | INFO | AI DATA
+2026-07-20 17:06:35,159 | INFO | company        : 
+2026-07-20 17:06:35,159 | INFO | job_title      : 
+2026-07-20 17:06:35,160 | INFO | sector         : 
+2026-07-20 17:06:35,160 | INFO | city           : Delhi
+2026-07-20 17:06:35,160 | INFO | state          : Delhi
+2026-07-20 17:06:35,160 | INFO | country        : India
+2026-07-20 17:06:35,160 | INFO | start_date     : 
+2026-07-20 17:06:35,160 | INFO | 
+2026-07-20 17:06:35,160 | INFO | CHANGES
+2026-07-20 17:06:35,161 | INFO | No changes detected.
+2026-07-20 17:06:40,162 | INFO | 
+2026-07-20 17:06:40,162 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:06:40,162 | INFO | [17/77] Processing Profile
+2026-07-20 17:06:40,162 | INFO | Name      : Ritish Verma
+2026-07-20 17:06:40,162 | INFO | Roll No   : 23510096
+2026-07-20 17:06:40,162 | INFO | LinkedIn  : https://www.linkedin.com/in/ritish-verma-36762329a?utm_source=share_via&utm_content=profile&utm_medium=member_android
+2026-07-20 17:06:40,162 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:06:40,163 | INFO | Starting pipeline for: Ritish Verma
+2026-07-20 17:06:40,163 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:06:40,163 | INFO | Opening profile: https://www.linkedin.com/in/ritish-verma-36762329a
+2026-07-20 17:06:46,631 | INFO | Shutting down pipeline...
+2026-07-20 17:06:46,631 | INFO | Closing browser...
+2026-07-20 17:17:53,607 | INFO | Fetching profiles from Google Sheet...
+2026-07-20 17:17:54,024 | INFO | Loaded 77 profiles.
+2026-07-20 17:17:54,025 | INFO | Starting Chrome...
+2026-07-20 17:17:54,603 | INFO | Chrome started successfully.
+2026-07-20 17:17:54,603 | INFO | ================================================================================
+2026-07-20 17:17:54,603 | INFO | Starting LinkedIn Alumni Scan
+2026-07-20 17:17:54,604 | INFO | Profiles Found : 77
+2026-07-20 17:17:54,604 | INFO | Auto Update    : True
+2026-07-20 17:17:54,604 | INFO | ================================================================================
+2026-07-20 17:17:54,604 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:17:54,604 | INFO | [1/77] Processing Profile
+2026-07-20 17:17:54,604 | INFO | Name      : Ankit Mishra
+2026-07-20 17:17:54,605 | INFO | Roll No   : 23510012
+2026-07-20 17:17:54,605 | INFO | LinkedIn  : 0
+2026-07-20 17:17:54,605 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:17:54,605 | WARNING | Skipped - No LinkedIn profile.
+2026-07-20 17:17:59,606 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:17:59,606 | INFO | [2/77] Processing Profile
+2026-07-20 17:17:59,606 | INFO | Name      : Bhushan Ravi Kape
+2026-07-20 17:17:59,606 | INFO | Roll No   : 23510024
+2026-07-20 17:17:59,607 | INFO | LinkedIn  : https://www.linkedin.com/in/bhushan-kape-871366365/
+2026-07-20 17:17:59,607 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:17:59,607 | INFO | Starting pipeline for: Bhushan Ravi Kape
+2026-07-20 17:17:59,607 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:17:59,607 | INFO | Opening profile: https://www.linkedin.com/in/bhushan-kape-871366365/
+2026-07-20 17:18:04,329 | INFO | Profile loaded.
+2026-07-20 17:18:05,514 | INFO | Top screenshot saved: screenshots/top/23510024.png
+2026-07-20 17:18:05,514 | INFO | Opening Experience page...
+2026-07-20 17:18:11,673 | INFO | Experience screenshot saved: screenshots/experience/23510024.png
+2026-07-20 17:18:11,673 | INFO | Profile screenshots captured successfully.
+2026-07-20 17:18:11,674 | INFO | Running AI extraction...
+2026-07-20 17:18:11,674 | INFO | Gemini Attempt 1/3
+2026-07-20 17:18:11,674 | INFO | Top Screenshot: screenshots/top/23510024.png
+2026-07-20 17:18:11,674 | INFO | Experience Screenshot: screenshots/experience/23510024.png
+2026-07-20 17:18:11,700 | INFO | Sending request to Gemini...
+2026-07-20 17:18:14,180 | INFO | Gemini response received.
+2026-07-20 17:18:14,180 | INFO | AI extraction completed successfully.
+2026-07-20 17:18:14,182 | INFO | AI extraction successful.
+2026-07-20 17:18:14,182 | INFO | Comparing AI data with Google Sheet...
+2026-07-20 17:18:15,331 | INFO | Comparison complete. 0 field(s) changed.
+2026-07-20 17:18:15,331 | INFO | AI DATA
+2026-07-20 17:18:15,332 | INFO | company        : CDAC
+2026-07-20 17:18:15,332 | INFO | job_title      : Quantum Application Engineer
+2026-07-20 17:18:15,333 | INFO | sector         : Research
+2026-07-20 17:18:15,333 | INFO | city           : Noida
+2026-07-20 17:18:15,333 | INFO | state          : Uttar Pradesh
+2026-07-20 17:18:15,333 | INFO | country        : India
+2026-07-20 17:18:15,333 | INFO | start_date     : Sep 2025
+2026-07-20 17:18:15,334 | INFO | CHANGES
+2026-07-20 17:18:15,334 | INFO | No changes detected.
+2026-07-20 17:18:15,334 | INFO | Updating Google Sheet for: Bhushan Ravi Kape
+2026-07-20 17:18:16,605 | INFO | Google Sheet updated successfully for Bhushan Ravi Kape
+2026-07-20 17:18:16,605 | INFO | Last Checked updated.
+2026-07-20 17:18:21,605 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:18:21,606 | INFO | [3/77] Processing Profile
+2026-07-20 17:18:21,606 | INFO | Name      : Bikash Kumar Badatya
+2026-07-20 17:18:21,607 | INFO | Roll No   : 23510025
+2026-07-20 17:18:21,607 | INFO | LinkedIn  : https://www.linkedin.com/in/bikash-kumar-050932202/
+2026-07-20 17:18:21,607 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:18:21,608 | INFO | Starting pipeline for: Bikash Kumar Badatya
+2026-07-20 17:18:21,608 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:18:21,608 | INFO | Opening profile: https://www.linkedin.com/in/bikash-kumar-050932202/
+2026-07-20 17:18:26,092 | INFO | Profile loaded.
+2026-07-20 17:18:27,531 | INFO | Top screenshot saved: screenshots/top/23510025.png
+2026-07-20 17:18:27,532 | INFO | Opening Experience page...
+2026-07-20 17:18:32,733 | INFO | Experience screenshot saved: screenshots/experience/23510025.png
+2026-07-20 17:18:32,733 | INFO | Profile screenshots captured successfully.
+2026-07-20 17:18:32,733 | INFO | Running AI extraction...
+2026-07-20 17:18:32,734 | INFO | Gemini Attempt 1/3
+2026-07-20 17:18:32,734 | INFO | Top Screenshot: screenshots/top/23510025.png
+2026-07-20 17:18:32,734 | INFO | Experience Screenshot: screenshots/experience/23510025.png
+2026-07-20 17:18:32,752 | INFO | Sending request to Gemini...
+2026-07-20 17:18:35,229 | INFO | Gemini response received.
+2026-07-20 17:18:35,229 | INFO | AI extraction completed successfully.
+2026-07-20 17:18:35,229 | INFO | AI extraction successful.
+2026-07-20 17:18:35,230 | INFO | Comparing AI data with Google Sheet...
+2026-07-20 17:18:36,285 | INFO | Comparison complete. 0 field(s) changed.
+2026-07-20 17:18:36,285 | INFO | AI DATA
+2026-07-20 17:18:36,285 | INFO | company        : Apollo Sports
+2026-07-20 17:18:36,285 | INFO | job_title      : Research Specialist- Sports AI & Biomechanics
+2026-07-20 17:18:36,285 | INFO | sector         : Technology
+2026-07-20 17:18:36,285 | INFO | city           : 
+2026-07-20 17:18:36,285 | INFO | state          : 
+2026-07-20 17:18:36,286 | INFO | country        : India
+2026-07-20 17:18:36,286 | INFO | start_date     : Jul 2026
+2026-07-20 17:18:36,286 | INFO | CHANGES
+2026-07-20 17:18:36,286 | INFO | No changes detected.
+2026-07-20 17:18:36,286 | INFO | Updating Google Sheet for: Bikash Kumar Badatya
+2026-07-20 17:18:37,555 | INFO | Google Sheet updated successfully for Bikash Kumar Badatya
+2026-07-20 17:18:37,555 | INFO | Last Checked updated.
+2026-07-20 17:18:42,555 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:18:42,556 | INFO | [4/77] Processing Profile
+2026-07-20 17:18:42,556 | INFO | Name      : Dharam Dev
+2026-07-20 17:18:42,557 | INFO | Roll No   : 23510031
+2026-07-20 17:18:42,557 | INFO | LinkedIn  : https://www.linkedin.com/in/dharam-dev-55507425b/
+2026-07-20 17:18:42,557 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:18:42,557 | INFO | Starting pipeline for: Dharam Dev
+2026-07-20 17:18:42,558 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:18:42,558 | INFO | Opening profile: https://www.linkedin.com/in/dharam-dev-55507425b/
+2026-07-20 17:18:47,277 | INFO | Profile loaded.
+2026-07-20 17:18:48,216 | INFO | Top screenshot saved: screenshots/top/23510031.png
+2026-07-20 17:18:48,217 | INFO | Opening Experience page...
+2026-07-20 17:18:53,380 | INFO | Experience screenshot saved: screenshots/experience/23510031.png
+2026-07-20 17:18:53,380 | INFO | Profile screenshots captured successfully.
+2026-07-20 17:18:53,380 | INFO | Running AI extraction...
+2026-07-20 17:18:53,380 | INFO | Gemini Attempt 1/3
+2026-07-20 17:18:53,381 | INFO | Top Screenshot: screenshots/top/23510031.png
+2026-07-20 17:18:53,381 | INFO | Experience Screenshot: screenshots/experience/23510031.png
+2026-07-20 17:18:53,400 | INFO | Sending request to Gemini...
+2026-07-20 17:18:55,994 | INFO | Gemini response received.
+2026-07-20 17:18:55,994 | INFO | AI extraction completed successfully.
+2026-07-20 17:18:55,996 | INFO | AI extraction successful.
+2026-07-20 17:18:55,996 | INFO | Comparing AI data with Google Sheet...
+2026-07-20 17:18:57,046 | INFO | Comparison complete. 0 field(s) changed.
+2026-07-20 17:18:57,046 | INFO | AI DATA
+2026-07-20 17:18:57,047 | INFO | company        : Indian Institute of Technology Gandhinagar
+2026-07-20 17:18:57,047 | INFO | job_title      : Doctoral Student
+2026-07-20 17:18:57,047 | INFO | sector         : Education
+2026-07-20 17:18:57,048 | INFO | city           : Delhi
+2026-07-20 17:18:57,048 | INFO | state          : Delhi
+2026-07-20 17:18:57,048 | INFO | country        : India
+2026-07-20 17:18:57,050 | INFO | start_date     : Jul 2025
+2026-07-20 17:18:57,050 | INFO | CHANGES
+2026-07-20 17:18:57,050 | INFO | No changes detected.
+2026-07-20 17:18:57,050 | INFO | Updating Google Sheet for: Dharam Dev
+2026-07-20 17:18:59,394 | INFO | Google Sheet updated successfully for Dharam Dev
+2026-07-20 17:18:59,394 | INFO | Last Checked updated.
+2026-07-20 17:19:04,395 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:19:04,395 | INFO | [5/77] Processing Profile
+2026-07-20 17:19:04,395 | INFO | Name      : Dinesh Patel
+2026-07-20 17:19:04,396 | INFO | Roll No   : 23510032
+2026-07-20 17:19:04,396 | INFO | LinkedIn  : 0
+2026-07-20 17:19:04,396 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:19:04,396 | WARNING | Skipped - No LinkedIn profile.
+2026-07-20 17:19:09,397 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:19:09,398 | INFO | [6/77] Processing Profile
+2026-07-20 17:19:09,398 | INFO | Name      : Dipak Kumar
+2026-07-20 17:19:09,399 | INFO | Roll No   : 23510033
+2026-07-20 17:19:09,399 | INFO | LinkedIn  : https://www.linkedin.com/in/dipak-kumar-a52427292?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
+2026-07-20 17:19:09,399 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:19:09,400 | INFO | Starting pipeline for: Dipak Kumar
+2026-07-20 17:19:09,400 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:19:09,400 | INFO | Opening profile: https://www.linkedin.com/in/dipak-kumar-a52427292
+2026-07-20 17:19:13,680 | INFO | Profile loaded.
+2026-07-20 17:19:14,756 | INFO | Top screenshot saved: screenshots/top/23510033.png
+2026-07-20 17:19:14,757 | INFO | Opening Experience page...
+2026-07-20 17:19:20,551 | INFO | Experience screenshot saved: screenshots/experience/23510033.png
+2026-07-20 17:19:20,551 | INFO | Profile screenshots captured successfully.
+2026-07-20 17:19:20,551 | INFO | Running AI extraction...
+2026-07-20 17:19:20,552 | INFO | Gemini Attempt 1/3
+2026-07-20 17:19:20,552 | INFO | Top Screenshot: screenshots/top/23510033.png
+2026-07-20 17:19:20,552 | INFO | Experience Screenshot: screenshots/experience/23510033.png
+2026-07-20 17:19:20,573 | INFO | Sending request to Gemini...
+2026-07-20 17:19:23,057 | INFO | Gemini response received.
+2026-07-20 17:19:23,057 | INFO | AI extraction completed successfully.
+2026-07-20 17:19:23,058 | INFO | AI extraction successful.
+2026-07-20 17:19:23,058 | INFO | Comparing AI data with Google Sheet...
+2026-07-20 17:19:23,059 | INFO | Comparison complete. 0 field(s) changed.
+2026-07-20 17:19:23,059 | INFO | AI DATA
+2026-07-20 17:19:23,059 | INFO | company        : 
+2026-07-20 17:19:23,059 | INFO | job_title      : 
+2026-07-20 17:19:23,059 | INFO | sector         : 
+2026-07-20 17:19:23,059 | INFO | city           : 
+2026-07-20 17:19:23,059 | INFO | state          : 
+2026-07-20 17:19:23,059 | INFO | country        : 
+2026-07-20 17:19:23,060 | INFO | start_date     : 
+2026-07-20 17:19:23,060 | INFO | CHANGES
+2026-07-20 17:19:23,060 | INFO | No changes detected.
+2026-07-20 17:19:23,060 | INFO | Updating Google Sheet for: Dipak Kumar
+2026-07-20 17:19:24,308 | INFO | Google Sheet updated successfully for Dipak Kumar
+2026-07-20 17:19:24,308 | INFO | Last Checked updated.
+2026-07-20 17:19:29,309 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:19:29,309 | INFO | [7/77] Processing Profile
+2026-07-20 17:19:29,309 | INFO | Name      : Mishra Gauravshankar Pramodkumar Sunita
+2026-07-20 17:19:29,309 | INFO | Roll No   : 23510039
+2026-07-20 17:19:29,310 | INFO | LinkedIn  : 0
+2026-07-20 17:19:29,310 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:19:29,310 | WARNING | Skipped - No LinkedIn profile.
+2026-07-20 17:19:34,311 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:19:34,311 | INFO | [8/77] Processing Profile
+2026-07-20 17:19:34,312 | INFO | Name      : Hritik
+2026-07-20 17:19:34,312 | INFO | Roll No   : 23510045
+2026-07-20 17:19:34,312 | INFO | LinkedIn  : 0
+2026-07-20 17:19:34,313 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:19:34,313 | WARNING | Skipped - No LinkedIn profile.
+2026-07-20 17:19:39,314 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:19:39,314 | INFO | [9/77] Processing Profile
+2026-07-20 17:19:39,314 | INFO | Name      : Savla Jainam Lakhamshi Sushila
+2026-07-20 17:19:39,315 | INFO | Roll No   : 23510046
+2026-07-20 17:19:39,315 | INFO | LinkedIn  : https://www.linkedin.com/in/jainam-savla-9a46b6157/
+2026-07-20 17:19:39,315 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:19:39,316 | INFO | Starting pipeline for: Savla Jainam Lakhamshi Sushila
+2026-07-20 17:19:39,316 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:19:39,316 | INFO | Opening profile: https://www.linkedin.com/in/jainam-savla-9a46b6157/
+2026-07-20 17:19:43,649 | INFO | Profile loaded.
+2026-07-20 17:19:44,379 | INFO | Top screenshot saved: screenshots/top/23510046.png
+2026-07-20 17:19:44,379 | INFO | Opening Experience page...
+2026-07-20 17:19:49,564 | INFO | Experience screenshot saved: screenshots/experience/23510046.png
+2026-07-20 17:19:49,564 | INFO | Profile screenshots captured successfully.
+2026-07-20 17:19:49,564 | INFO | Running AI extraction...
+2026-07-20 17:19:49,564 | INFO | Gemini Attempt 1/3
+2026-07-20 17:19:49,564 | INFO | Top Screenshot: screenshots/top/23510046.png
+2026-07-20 17:19:49,565 | INFO | Experience Screenshot: screenshots/experience/23510046.png
+2026-07-20 17:19:49,577 | INFO | Sending request to Gemini...
+2026-07-20 17:19:51,917 | INFO | Gemini response received.
+2026-07-20 17:19:51,918 | INFO | AI extraction completed successfully.
+2026-07-20 17:19:51,920 | INFO | AI extraction successful.
+2026-07-20 17:19:51,920 | INFO | Comparing AI data with Google Sheet...
+2026-07-20 17:19:52,959 | INFO | Comparison complete. 0 field(s) changed.
+2026-07-20 17:19:52,960 | INFO | AI DATA
+2026-07-20 17:19:52,961 | INFO | company        : Indian Institute of Technology Gandhinagar
+2026-07-20 17:19:52,962 | INFO | job_title      : Senior Student
+2026-07-20 17:19:52,962 | INFO | sector         : Education
+2026-07-20 17:19:52,963 | INFO | city           : Mumbai
+2026-07-20 17:19:52,963 | INFO | state          : Maharashtra
+2026-07-20 17:19:52,963 | INFO | country        : India
+2026-07-20 17:19:52,964 | INFO | start_date     : Dec 2024
+2026-07-20 17:19:52,964 | INFO | CHANGES
+2026-07-20 17:19:52,964 | INFO | No changes detected.
+2026-07-20 17:19:52,965 | INFO | Updating Google Sheet for: Savla Jainam Lakhamshi Sushila
+2026-07-20 17:19:54,471 | INFO | Google Sheet updated successfully for Savla Jainam Lakhamshi Sushila
+2026-07-20 17:19:54,472 | INFO | Last Checked updated.
+2026-07-20 17:19:59,472 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:19:59,473 | INFO | [10/77] Processing Profile
+2026-07-20 17:19:59,473 | INFO | Name      : Makvana Jaydeep Nanjibhai
+2026-07-20 17:19:59,473 | INFO | Roll No   : 23510049
+2026-07-20 17:19:59,473 | INFO | LinkedIn  : 0
+2026-07-20 17:19:59,474 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:19:59,474 | WARNING | Skipped - No LinkedIn profile.
+2026-07-20 17:20:04,475 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:20:04,476 | INFO | [11/77] Processing Profile
+2026-07-20 17:20:04,476 | INFO | Name      : Jitendra Vallabh
+2026-07-20 17:20:04,476 | INFO | Roll No   : 23510051
+2026-07-20 17:20:04,476 | INFO | LinkedIn  : https://www.linkedin.com/in/jitendra-vallabh-ba7aa9308/
+2026-07-20 17:20:04,476 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:20:04,476 | INFO | Starting pipeline for: Jitendra Vallabh
+2026-07-20 17:20:04,477 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:20:04,477 | INFO | Opening profile: https://www.linkedin.com/in/jitendra-vallabh-ba7aa9308/
+2026-07-20 17:20:08,707 | INFO | Profile loaded.
+2026-07-20 17:20:09,715 | INFO | Top screenshot saved: screenshots/top/23510051.png
+2026-07-20 17:20:09,716 | INFO | Opening Experience page...
+2026-07-20 17:20:15,324 | INFO | Experience screenshot saved: screenshots/experience/23510051.png
+2026-07-20 17:20:15,325 | INFO | Profile screenshots captured successfully.
+2026-07-20 17:20:15,325 | INFO | Running AI extraction...
+2026-07-20 17:20:15,325 | INFO | Gemini Attempt 1/3
+2026-07-20 17:20:15,325 | INFO | Top Screenshot: screenshots/top/23510051.png
+2026-07-20 17:20:15,325 | INFO | Experience Screenshot: screenshots/experience/23510051.png
+2026-07-20 17:20:15,339 | INFO | Sending request to Gemini...
+2026-07-20 17:20:17,991 | INFO | Gemini response received.
+2026-07-20 17:20:17,992 | INFO | AI extraction completed successfully.
+2026-07-20 17:20:17,993 | INFO | AI extraction successful.
+2026-07-20 17:20:17,993 | INFO | Comparing AI data with Google Sheet...
+2026-07-20 17:20:17,993 | INFO | Comparison complete. 0 field(s) changed.
+2026-07-20 17:20:17,993 | INFO | AI DATA
+2026-07-20 17:20:17,993 | INFO | company        : 
+2026-07-20 17:20:17,993 | INFO | job_title      : 
+2026-07-20 17:20:17,993 | INFO | sector         : 
+2026-07-20 17:20:17,993 | INFO | city           : 
+2026-07-20 17:20:17,994 | INFO | state          : 
+2026-07-20 17:20:17,994 | INFO | country        : 
+2026-07-20 17:20:17,994 | INFO | start_date     : 
+2026-07-20 17:20:17,994 | INFO | CHANGES
+2026-07-20 17:20:17,994 | INFO | No changes detected.
+2026-07-20 17:20:17,994 | INFO | Updating Google Sheet for: Jitendra Vallabh
+2026-07-20 17:20:19,426 | INFO | Google Sheet updated successfully for Jitendra Vallabh
+2026-07-20 17:20:19,427 | INFO | Last Checked updated.
+2026-07-20 17:20:24,427 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:20:24,428 | INFO | [12/77] Processing Profile
+2026-07-20 17:20:24,428 | INFO | Name      : Kartikey Garkhal
+2026-07-20 17:20:24,429 | INFO | Roll No   : 23510053
+2026-07-20 17:20:24,429 | INFO | LinkedIn  : https://www.linkedin.com/in/kartikey-garkhal-4907822a0/
+2026-07-20 17:20:24,430 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:20:24,430 | INFO | Starting pipeline for: Kartikey Garkhal
+2026-07-20 17:20:24,431 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:20:24,431 | INFO | Opening profile: https://www.linkedin.com/in/kartikey-garkhal-4907822a0/
+2026-07-20 17:20:28,842 | INFO | Profile loaded.
+2026-07-20 17:20:29,751 | INFO | Top screenshot saved: screenshots/top/23510053.png
+2026-07-20 17:20:29,751 | INFO | Opening Experience page...
+2026-07-20 17:20:34,736 | INFO | Experience screenshot saved: screenshots/experience/23510053.png
+2026-07-20 17:20:34,736 | INFO | Profile screenshots captured successfully.
+2026-07-20 17:20:34,736 | INFO | Running AI extraction...
+2026-07-20 17:20:34,736 | INFO | Gemini Attempt 1/3
+2026-07-20 17:20:34,736 | INFO | Top Screenshot: screenshots/top/23510053.png
+2026-07-20 17:20:34,736 | INFO | Experience Screenshot: screenshots/experience/23510053.png
+2026-07-20 17:20:34,750 | INFO | Sending request to Gemini...
+2026-07-20 17:20:37,453 | INFO | Gemini response received.
+2026-07-20 17:20:37,454 | INFO | AI extraction completed successfully.
+2026-07-20 17:20:37,455 | INFO | AI extraction successful.
+2026-07-20 17:20:37,455 | INFO | Comparing AI data with Google Sheet...
+2026-07-20 17:20:37,455 | INFO | Comparison complete. 0 field(s) changed.
+2026-07-20 17:20:37,456 | INFO | AI DATA
+2026-07-20 17:20:37,456 | INFO | company        : 
+2026-07-20 17:20:37,456 | INFO | job_title      : 
+2026-07-20 17:20:37,456 | INFO | sector         : 
+2026-07-20 17:20:37,457 | INFO | city           : 
+2026-07-20 17:20:37,457 | INFO | state          : 
+2026-07-20 17:20:37,457 | INFO | country        : 
+2026-07-20 17:20:37,458 | INFO | start_date     : 
+2026-07-20 17:20:37,458 | INFO | CHANGES
+2026-07-20 17:20:37,458 | INFO | No changes detected.
+2026-07-20 17:20:37,459 | INFO | Updating Google Sheet for: Kartikey Garkhal
+2026-07-20 17:20:39,481 | INFO | Google Sheet updated successfully for Kartikey Garkhal
+2026-07-20 17:20:39,481 | INFO | Last Checked updated.
+2026-07-20 17:20:44,482 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:20:44,482 | INFO | [13/77] Processing Profile
+2026-07-20 17:20:44,483 | INFO | Name      : Mohit Kumar
+2026-07-20 17:20:44,483 | INFO | Roll No   : 23510070
+2026-07-20 17:20:44,484 | INFO | LinkedIn  : https://www.linkedin.com/in/mohit-kumar-3307951a5?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
+2026-07-20 17:20:44,484 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:20:44,484 | INFO | Starting pipeline for: Mohit Kumar
+2026-07-20 17:20:44,485 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:20:44,485 | INFO | Opening profile: https://www.linkedin.com/in/mohit-kumar-3307951a5
+2026-07-20 17:20:49,120 | INFO | Profile loaded.
+2026-07-20 17:20:50,446 | INFO | Top screenshot saved: screenshots/top/23510070.png
+2026-07-20 17:20:50,447 | INFO | Opening Experience page...
+2026-07-20 17:20:55,587 | INFO | Experience screenshot saved: screenshots/experience/23510070.png
+2026-07-20 17:20:55,588 | INFO | Profile screenshots captured successfully.
+2026-07-20 17:20:55,588 | INFO | Running AI extraction...
+2026-07-20 17:20:55,589 | INFO | Gemini Attempt 1/3
+2026-07-20 17:20:55,589 | INFO | Top Screenshot: screenshots/top/23510070.png
+2026-07-20 17:20:55,589 | INFO | Experience Screenshot: screenshots/experience/23510070.png
+2026-07-20 17:20:55,629 | INFO | Sending request to Gemini...
+2026-07-20 17:20:57,840 | INFO | Gemini response received.
+2026-07-20 17:20:57,841 | INFO | AI extraction completed successfully.
+2026-07-20 17:20:57,843 | INFO | AI extraction successful.
+2026-07-20 17:20:57,843 | INFO | Comparing AI data with Google Sheet...
+2026-07-20 17:20:57,844 | INFO | Comparison complete. 0 field(s) changed.
+2026-07-20 17:20:57,844 | INFO | AI DATA
+2026-07-20 17:20:57,845 | INFO | company        : 
+2026-07-20 17:20:57,845 | INFO | job_title      : 
+2026-07-20 17:20:57,846 | INFO | sector         : 
+2026-07-20 17:20:57,846 | INFO | city           : 
+2026-07-20 17:20:57,850 | INFO | state          : 
+2026-07-20 17:20:57,851 | INFO | country        : 
+2026-07-20 17:20:57,852 | INFO | start_date     : 
+2026-07-20 17:20:57,852 | INFO | CHANGES
+2026-07-20 17:20:57,852 | INFO | No changes detected.
+2026-07-20 17:20:57,853 | INFO | Updating Google Sheet for: Mohit Kumar
+2026-07-20 17:20:59,240 | INFO | Google Sheet updated successfully for Mohit Kumar
+2026-07-20 17:20:59,241 | INFO | Last Checked updated.
+2026-07-20 17:21:04,242 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:21:04,243 | INFO | [14/77] Processing Profile
+2026-07-20 17:21:04,243 | INFO | Name      : Pranav S S
+2026-07-20 17:21:04,244 | INFO | Roll No   : 23510082
+2026-07-20 17:21:04,245 | INFO | LinkedIn  : https://www.linkedin.com/in/pranavss02/
+2026-07-20 17:21:04,245 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:21:04,245 | INFO | Starting pipeline for: Pranav S S
+2026-07-20 17:21:04,246 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:21:04,246 | INFO | Opening profile: https://www.linkedin.com/in/pranavss02/
+2026-07-20 17:21:08,857 | INFO | Profile loaded.
+2026-07-20 17:21:10,056 | INFO | Top screenshot saved: screenshots/top/23510082.png
+2026-07-20 17:21:10,056 | INFO | Opening Experience page...
+2026-07-20 17:21:16,262 | INFO | Experience screenshot saved: screenshots/experience/23510082.png
+2026-07-20 17:21:16,262 | INFO | Profile screenshots captured successfully.
+2026-07-20 17:21:16,263 | INFO | Running AI extraction...
+2026-07-20 17:21:16,263 | INFO | Gemini Attempt 1/3
+2026-07-20 17:21:16,263 | INFO | Top Screenshot: screenshots/top/23510082.png
+2026-07-20 17:21:16,263 | INFO | Experience Screenshot: screenshots/experience/23510082.png
+2026-07-20 17:21:16,281 | INFO | Sending request to Gemini...
+2026-07-20 17:21:19,075 | INFO | Gemini response received.
+2026-07-20 17:21:19,076 | INFO | AI extraction completed successfully.
+2026-07-20 17:21:19,077 | INFO | AI extraction successful.
+2026-07-20 17:21:19,077 | INFO | Comparing AI data with Google Sheet...
+2026-07-20 17:21:20,128 | INFO | Comparison complete. 0 field(s) changed.
+2026-07-20 17:21:20,128 | INFO | AI DATA
+2026-07-20 17:21:20,129 | INFO | company        : 
+2026-07-20 17:21:20,129 | INFO | job_title      : 
+2026-07-20 17:21:20,131 | INFO | sector         : 
+2026-07-20 17:21:20,131 | INFO | city           : Gandhinagar
+2026-07-20 17:21:20,133 | INFO | state          : Gujarat
+2026-07-20 17:21:20,136 | INFO | country        : India
+2026-07-20 17:21:20,136 | INFO | start_date     : 
+2026-07-20 17:21:20,137 | INFO | CHANGES
+2026-07-20 17:21:20,137 | INFO | No changes detected.
+2026-07-20 17:21:20,138 | INFO | Updating Google Sheet for: Pranav S S
+2026-07-20 17:21:21,535 | INFO | Google Sheet updated successfully for Pranav S S
+2026-07-20 17:21:21,536 | INFO | Last Checked updated.
+2026-07-20 17:21:26,537 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:21:26,537 | INFO | [15/77] Processing Profile
+2026-07-20 17:21:26,537 | INFO | Name      : Pritam
+2026-07-20 17:21:26,537 | INFO | Roll No   : 23510087
+2026-07-20 17:21:26,538 | INFO | LinkedIn  : 0
+2026-07-20 17:21:26,538 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:21:26,538 | WARNING | Skipped - No LinkedIn profile.
+2026-07-20 17:21:31,539 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:21:31,540 | INFO | [16/77] Processing Profile
+2026-07-20 17:21:31,540 | INFO | Name      : Rishabh Khatri
+2026-07-20 17:21:31,540 | INFO | Roll No   : 23510095
+2026-07-20 17:21:31,541 | INFO | LinkedIn  : https://www.linkedin.com/in/rishabh-khatri-705728309/
+2026-07-20 17:21:31,541 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:21:31,541 | INFO | Starting pipeline for: Rishabh Khatri
+2026-07-20 17:21:31,541 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:21:31,541 | INFO | Opening profile: https://www.linkedin.com/in/rishabh-khatri-705728309/
+2026-07-20 17:21:35,835 | INFO | Profile loaded.
+2026-07-20 17:21:37,015 | INFO | Top screenshot saved: screenshots/top/23510095.png
+2026-07-20 17:21:37,016 | INFO | Opening Experience page...
+2026-07-20 17:21:42,339 | INFO | Experience screenshot saved: screenshots/experience/23510095.png
+2026-07-20 17:21:42,339 | INFO | Profile screenshots captured successfully.
+2026-07-20 17:21:42,339 | INFO | Running AI extraction...
+2026-07-20 17:21:42,339 | INFO | Gemini Attempt 1/3
+2026-07-20 17:21:42,339 | INFO | Top Screenshot: screenshots/top/23510095.png
+2026-07-20 17:21:42,339 | INFO | Experience Screenshot: screenshots/experience/23510095.png
+2026-07-20 17:21:42,356 | INFO | Sending request to Gemini...
+2026-07-20 17:21:44,737 | INFO | Gemini response received.
+2026-07-20 17:21:44,739 | INFO | AI extraction completed successfully.
+2026-07-20 17:21:44,740 | INFO | AI extraction successful.
+2026-07-20 17:21:44,741 | INFO | Comparing AI data with Google Sheet...
+2026-07-20 17:21:44,741 | INFO | Comparison complete. 0 field(s) changed.
+2026-07-20 17:21:44,741 | INFO | AI DATA
+2026-07-20 17:21:44,741 | INFO | company        : 
+2026-07-20 17:21:44,742 | INFO | job_title      : 
+2026-07-20 17:21:44,742 | INFO | sector         : 
+2026-07-20 17:21:44,742 | INFO | city           : Delhi
+2026-07-20 17:21:44,742 | INFO | state          : Delhi
+2026-07-20 17:21:44,742 | INFO | country        : India
+2026-07-20 17:21:44,742 | INFO | start_date     : 
+2026-07-20 17:21:44,742 | INFO | CHANGES
+2026-07-20 17:21:44,743 | INFO | No changes detected.
+2026-07-20 17:21:44,743 | INFO | Updating Google Sheet for: Rishabh Khatri
+2026-07-20 17:21:46,067 | INFO | Google Sheet updated successfully for Rishabh Khatri
+2026-07-20 17:21:46,067 | INFO | Last Checked updated.
+2026-07-20 17:21:51,068 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:21:51,069 | INFO | [17/77] Processing Profile
+2026-07-20 17:21:51,069 | INFO | Name      : Ritish Verma
+2026-07-20 17:21:51,069 | INFO | Roll No   : 23510096
+2026-07-20 17:21:51,070 | INFO | LinkedIn  : https://www.linkedin.com/in/ritish-verma-36762329a?utm_source=share_via&utm_content=profile&utm_medium=member_android
+2026-07-20 17:21:51,070 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:21:51,070 | INFO | Starting pipeline for: Ritish Verma
+2026-07-20 17:21:51,070 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:21:51,070 | INFO | Opening profile: https://www.linkedin.com/in/ritish-verma-36762329a
+2026-07-20 17:21:55,786 | INFO | Profile loaded.
+2026-07-20 17:21:57,001 | INFO | Top screenshot saved: screenshots/top/23510096.png
+2026-07-20 17:21:57,001 | INFO | Opening Experience page...
+2026-07-20 17:22:02,309 | INFO | Experience screenshot saved: screenshots/experience/23510096.png
+2026-07-20 17:22:02,309 | INFO | Profile screenshots captured successfully.
+2026-07-20 17:22:02,309 | INFO | Running AI extraction...
+2026-07-20 17:22:02,310 | INFO | Gemini Attempt 1/3
+2026-07-20 17:22:02,310 | INFO | Top Screenshot: screenshots/top/23510096.png
+2026-07-20 17:22:02,311 | INFO | Experience Screenshot: screenshots/experience/23510096.png
+2026-07-20 17:22:02,360 | INFO | Sending request to Gemini...
+2026-07-20 17:22:04,792 | INFO | Gemini response received.
+2026-07-20 17:22:04,792 | INFO | AI extraction completed successfully.
+2026-07-20 17:22:04,793 | INFO | AI extraction successful.
+2026-07-20 17:22:04,793 | INFO | Comparing AI data with Google Sheet...
+2026-07-20 17:22:06,869 | INFO | Comparison complete. 4 field(s) changed.
+2026-07-20 17:22:06,870 | INFO | AI DATA
+2026-07-20 17:22:06,870 | INFO | company        : ETH Zürich
+2026-07-20 17:22:06,872 | INFO | job_title      : Master Thesis Project
+2026-07-20 17:22:06,872 | INFO | sector         : Research
+2026-07-20 17:22:06,872 | INFO | city           : Zurich
+2026-07-20 17:22:06,872 | INFO | state          : Zurich
+2026-07-20 17:22:06,872 | INFO | country        : Switzerland
+2026-07-20 17:22:06,873 | INFO | start_date     : Apr 2026
+2026-07-20 17:22:06,873 | INFO | CHANGES
+2026-07-20 17:22:06,873 | INFO | company
+2026-07-20 17:22:06,874 | INFO |     Old : ECOLE NORMALE SUPERIEURE
+2026-07-20 17:22:06,874 | INFO |     New : ETH Zürich
+2026-07-20 17:22:06,874 | INFO | job_title
+2026-07-20 17:22:06,874 | INFO |     Old : RESEARCH INTERN
+2026-07-20 17:22:06,874 | INFO |     New : Master Thesis Project
+2026-07-20 17:22:06,874 | INFO | sector
+2026-07-20 17:22:06,874 | INFO |     Old : EDUCATION
+2026-07-20 17:22:06,874 | INFO |     New : Research
+2026-07-20 17:22:06,874 | INFO | start_date
+2026-07-20 17:22:06,875 | INFO |     Old : 
+2026-07-20 17:22:06,875 | INFO |     New : Apr 2026
+2026-07-20 17:22:06,875 | INFO | Updating Google Sheet for: Ritish Verma
+2026-07-20 17:22:08,874 | INFO | Designation: RESEARCH INTERN -> Master Thesis Project
+2026-07-20 17:22:09,270 | INFO | Organization/Institute/University: ECOLE NORMALE SUPERIEURE -> ETH Zürich
+2026-07-20 17:22:09,659 | INFO | Sector: EDUCATION -> Research
+2026-07-20 17:22:10,045 | INFO | Month and Year of Joining:  -> Apr 2026
+2026-07-20 17:22:11,325 | INFO | Google Sheet updated successfully for Ritish Verma
+2026-07-20 17:22:11,325 | INFO | Google Sheet updated (changes + Last Checked).
+2026-07-20 17:22:16,326 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:22:16,326 | INFO | [18/77] Processing Profile
+2026-07-20 17:22:16,327 | INFO | Name      : Rudraksh Verma
+2026-07-20 17:22:16,327 | INFO | Roll No   : 23510097
+2026-07-20 17:22:16,328 | INFO | LinkedIn  : 0
+2026-07-20 17:22:16,328 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:22:16,328 | WARNING | Skipped - No LinkedIn profile.
+2026-07-20 17:22:21,329 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:22:21,330 | INFO | [19/77] Processing Profile
+2026-07-20 17:22:21,330 | INFO | Name      : Sarang Rathi
+2026-07-20 17:22:21,330 | INFO | Roll No   : 23510102
+2026-07-20 17:22:21,331 | INFO | LinkedIn  : https://www.linkedin.com/in/sarang-rathi-5620502a2?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
+2026-07-20 17:22:21,331 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:22:21,332 | INFO | Starting pipeline for: Sarang Rathi
+2026-07-20 17:22:21,332 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:22:21,332 | INFO | Opening profile: https://www.linkedin.com/in/sarang-rathi-5620502a2
+2026-07-20 17:22:25,619 | INFO | Shutting down pipeline...
+2026-07-20 17:22:25,619 | INFO | Closing browser...
+2026-07-20 17:30:31,947 | INFO | Fetching profiles from Google Sheet...
+2026-07-20 17:30:32,410 | INFO | Loaded 77 profiles.
+2026-07-20 17:30:32,411 | INFO | Starting Chrome...
+2026-07-20 17:30:32,985 | INFO | Chrome started successfully.
+2026-07-20 17:30:32,985 | INFO | ================================================================================
+2026-07-20 17:30:32,986 | INFO | Starting LinkedIn Alumni Scan
+2026-07-20 17:30:32,986 | INFO | Profiles Found : 77
+2026-07-20 17:30:32,986 | INFO | Auto Update    : True
+2026-07-20 17:30:32,986 | INFO | ================================================================================
+2026-07-20 17:30:32,986 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:30:32,986 | INFO | [1/77] Processing Profile
+2026-07-20 17:30:32,987 | INFO | Name      : Ankit Mishra
+2026-07-20 17:30:32,987 | INFO | Roll No   : 23510012
+2026-07-20 17:30:32,987 | INFO | LinkedIn  : 0
+2026-07-20 17:30:32,987 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:30:32,987 | WARNING | Skipped - No LinkedIn profile.
+2026-07-20 17:30:37,988 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:30:37,988 | INFO | [2/77] Processing Profile
+2026-07-20 17:30:37,988 | INFO | Name      : Bhushan Ravi Kape
+2026-07-20 17:30:37,989 | INFO | Roll No   : 23510024
+2026-07-20 17:30:37,989 | INFO | LinkedIn  : https://www.linkedin.com/in/bhushan-kape-871366365/
+2026-07-20 17:30:37,989 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:30:37,989 | INFO | Starting pipeline for: Bhushan Ravi Kape
+2026-07-20 17:30:37,989 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:30:37,989 | INFO | Opening profile: https://www.linkedin.com/in/bhushan-kape-871366365/
+2026-07-20 17:30:42,689 | INFO | Profile loaded.
+2026-07-20 17:30:43,385 | INFO | Top screenshot saved: screenshots/top/23510024.png
+2026-07-20 17:30:43,385 | INFO | Opening Experience page...
+2026-07-20 17:30:49,670 | INFO | Experience screenshot saved: screenshots/experience/23510024.png
+2026-07-20 17:30:49,670 | INFO | Profile screenshots captured successfully.
+2026-07-20 17:30:49,670 | INFO | Running AI extraction...
+2026-07-20 17:30:49,670 | INFO | Gemini Attempt 1/3
+2026-07-20 17:30:49,671 | INFO | Top Screenshot: screenshots/top/23510024.png
+2026-07-20 17:30:49,671 | INFO | Experience Screenshot: screenshots/experience/23510024.png
+2026-07-20 17:30:49,695 | INFO | Sending request to Gemini...
+2026-07-20 17:30:52,381 | INFO | Gemini response received.
+2026-07-20 17:30:52,381 | INFO | AI extraction completed successfully.
+2026-07-20 17:30:52,382 | INFO | AI extraction successful.
+2026-07-20 17:30:52,382 | INFO | Comparing AI data with Google Sheet...
+2026-07-20 17:30:52,382 | INFO | Comparison complete. 1 field(s) changed.
+2026-07-20 17:30:52,382 | INFO | AI DATA
+2026-07-20 17:30:52,382 | INFO | company        : CDAC
+2026-07-20 17:30:52,383 | INFO | job_title      : Quantum Application Engineer
+2026-07-20 17:30:52,383 | INFO | sector         : Technology
+2026-07-20 17:30:52,383 | INFO | city           : Noida
+2026-07-20 17:30:52,383 | INFO | state          : Uttar Pradesh
+2026-07-20 17:30:52,383 | INFO | country        : India
+2026-07-20 17:30:52,383 | INFO | start_date     : Sep 2025
+2026-07-20 17:30:52,383 | INFO | CHANGES
+2026-07-20 17:30:52,383 | INFO | sector
+2026-07-20 17:30:52,383 | INFO |     Old : Research
+2026-07-20 17:30:52,384 | INFO |     New : Technology
+2026-07-20 17:30:52,384 | INFO | Updating Google Sheet for: Bhushan Ravi Kape
+2026-07-20 17:30:53,397 | INFO | Sector: Research -> Technology
+2026-07-20 17:30:54,772 | INFO | Google Sheet updated successfully for Bhushan Ravi Kape
+2026-07-20 17:30:54,772 | INFO | Google Sheet updated (changes + Last Checked).
+2026-07-20 17:30:59,773 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:30:59,773 | INFO | [3/77] Processing Profile
+2026-07-20 17:30:59,773 | INFO | Name      : Bikash Kumar Badatya
+2026-07-20 17:30:59,774 | INFO | Roll No   : 23510025
+2026-07-20 17:30:59,774 | INFO | LinkedIn  : https://www.linkedin.com/in/bikash-kumar-050932202/
+2026-07-20 17:30:59,774 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:30:59,774 | INFO | Starting pipeline for: Bikash Kumar Badatya
+2026-07-20 17:30:59,774 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:30:59,775 | INFO | Opening profile: https://www.linkedin.com/in/bikash-kumar-050932202/
+2026-07-20 17:31:04,361 | INFO | Profile loaded.
+2026-07-20 17:31:06,143 | INFO | Top screenshot saved: screenshots/top/23510025.png
+2026-07-20 17:31:06,143 | INFO | Opening Experience page...
+2026-07-20 17:31:10,827 | INFO | Experience screenshot saved: screenshots/experience/23510025.png
+2026-07-20 17:31:10,828 | INFO | Profile screenshots captured successfully.
+2026-07-20 17:31:10,828 | INFO | Running AI extraction...
+2026-07-20 17:31:10,829 | INFO | Gemini Attempt 1/3
+2026-07-20 17:31:10,830 | INFO | Top Screenshot: screenshots/top/23510025.png
+2026-07-20 17:31:10,830 | INFO | Experience Screenshot: screenshots/experience/23510025.png
+2026-07-20 17:31:10,867 | INFO | Sending request to Gemini...
+2026-07-20 17:31:13,511 | INFO | Gemini response received.
+2026-07-20 17:31:13,511 | INFO | AI extraction completed successfully.
+2026-07-20 17:31:13,513 | INFO | AI extraction successful.
+2026-07-20 17:31:13,513 | INFO | Comparing AI data with Google Sheet...
+2026-07-20 17:31:13,514 | INFO | Comparison complete. 0 field(s) changed.
+2026-07-20 17:31:13,514 | INFO | AI DATA
+2026-07-20 17:31:13,514 | INFO | company        : Apollo Sports
+2026-07-20 17:31:13,514 | INFO | job_title      : Research Specialist- Sports AI & Biomechanics
+2026-07-20 17:31:13,515 | INFO | sector         : Technology
+2026-07-20 17:31:13,515 | INFO | city           : 
+2026-07-20 17:31:13,515 | INFO | state          : 
+2026-07-20 17:31:13,515 | INFO | country        : India
+2026-07-20 17:31:13,515 | INFO | start_date     : Jul 2026
+2026-07-20 17:31:13,515 | INFO | CHANGES
+2026-07-20 17:31:13,516 | INFO | No changes detected.
+2026-07-20 17:31:13,516 | INFO | Updating Google Sheet for: Bikash Kumar Badatya
+2026-07-20 17:31:14,881 | INFO | Google Sheet updated successfully for Bikash Kumar Badatya
+2026-07-20 17:31:14,881 | INFO | Last Checked updated.
+2026-07-20 17:31:19,883 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:31:19,883 | INFO | [4/77] Processing Profile
+2026-07-20 17:31:19,884 | INFO | Name      : Dharam Dev
+2026-07-20 17:31:19,884 | INFO | Roll No   : 23510031
+2026-07-20 17:31:19,885 | INFO | LinkedIn  : https://www.linkedin.com/in/dharam-dev-55507425b/
+2026-07-20 17:31:19,885 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:31:19,886 | INFO | Starting pipeline for: Dharam Dev
+2026-07-20 17:31:19,886 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:31:19,887 | INFO | Opening profile: https://www.linkedin.com/in/dharam-dev-55507425b/
+2026-07-20 17:31:24,547 | INFO | Profile loaded.
+2026-07-20 17:31:25,642 | INFO | Top screenshot saved: screenshots/top/23510031.png
+2026-07-20 17:31:25,642 | INFO | Opening Experience page...
+2026-07-20 17:31:30,765 | INFO | Experience screenshot saved: screenshots/experience/23510031.png
+2026-07-20 17:31:30,766 | INFO | Profile screenshots captured successfully.
+2026-07-20 17:31:30,766 | INFO | Running AI extraction...
+2026-07-20 17:31:30,766 | INFO | Gemini Attempt 1/3
+2026-07-20 17:31:30,766 | INFO | Top Screenshot: screenshots/top/23510031.png
+2026-07-20 17:31:30,767 | INFO | Experience Screenshot: screenshots/experience/23510031.png
+2026-07-20 17:31:30,787 | INFO | Sending request to Gemini...
+2026-07-20 17:31:32,974 | INFO | Gemini response received.
+2026-07-20 17:31:32,974 | INFO | AI extraction completed successfully.
+2026-07-20 17:31:32,974 | INFO | AI extraction successful.
+2026-07-20 17:31:32,974 | INFO | Comparing AI data with Google Sheet...
+2026-07-20 17:31:32,975 | INFO | Comparison complete. 2 field(s) changed.
+2026-07-20 17:31:32,975 | INFO | AI DATA
+2026-07-20 17:31:32,975 | INFO | company        : Indian Institute of Technology Gandhinagar
+2026-07-20 17:31:32,975 | INFO | job_title      : Doctoral Student
+2026-07-20 17:31:32,975 | INFO | sector         : Education
+2026-07-20 17:31:32,975 | INFO | city           : Delhi
+2026-07-20 17:31:32,975 | INFO | state          : Delhi
+2026-07-20 17:31:32,975 | INFO | country        : India
+2026-07-20 17:31:32,975 | INFO | start_date     : Jul 2025
+2026-07-20 17:31:32,975 | INFO | CHANGES
+2026-07-20 17:31:32,975 | INFO | city
+2026-07-20 17:31:32,975 | INFO |     Old : Gandhinagar
+2026-07-20 17:31:32,975 | INFO |     New : Delhi
+2026-07-20 17:31:32,975 | INFO | state
+2026-07-20 17:31:32,975 | INFO |     Old : GUJARAT
+2026-07-20 17:31:32,976 | INFO |     New : Delhi
+2026-07-20 17:31:32,976 | INFO | Updating Google Sheet for: Dharam Dev
+2026-07-20 17:31:33,854 | INFO | City: Gandhinagar -> Delhi
+2026-07-20 17:31:34,293 | INFO | State/ Province: GUJARAT -> Delhi
+2026-07-20 17:31:35,584 | INFO | Google Sheet updated successfully for Dharam Dev
+2026-07-20 17:31:35,584 | INFO | Google Sheet updated (changes + Last Checked).
+2026-07-20 17:31:40,585 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:31:40,585 | INFO | [5/77] Processing Profile
+2026-07-20 17:31:40,585 | INFO | Name      : Dinesh Patel
+2026-07-20 17:31:40,585 | INFO | Roll No   : 23510032
+2026-07-20 17:31:40,585 | INFO | LinkedIn  : 0
+2026-07-20 17:31:40,586 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:31:40,586 | WARNING | Skipped - No LinkedIn profile.
+2026-07-20 17:31:45,586 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:31:45,587 | INFO | [6/77] Processing Profile
+2026-07-20 17:31:45,587 | INFO | Name      : Dipak Kumar
+2026-07-20 17:31:45,587 | INFO | Roll No   : 23510033
+2026-07-20 17:31:45,587 | INFO | LinkedIn  : https://www.linkedin.com/in/dipak-kumar-a52427292?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
+2026-07-20 17:31:45,587 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:31:45,587 | INFO | Starting pipeline for: Dipak Kumar
+2026-07-20 17:31:45,587 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:31:45,587 | INFO | Opening profile: https://www.linkedin.com/in/dipak-kumar-a52427292
+2026-07-20 17:31:50,060 | INFO | Profile loaded.
+2026-07-20 17:31:51,375 | INFO | Top screenshot saved: screenshots/top/23510033.png
+2026-07-20 17:31:51,376 | INFO | Opening Experience page...
+2026-07-20 17:31:56,383 | INFO | Experience screenshot saved: screenshots/experience/23510033.png
+2026-07-20 17:31:56,383 | INFO | Profile screenshots captured successfully.
+2026-07-20 17:31:56,383 | INFO | Running AI extraction...
+2026-07-20 17:31:56,384 | INFO | Gemini Attempt 1/3
+2026-07-20 17:31:56,384 | INFO | Top Screenshot: screenshots/top/23510033.png
+2026-07-20 17:31:56,384 | INFO | Experience Screenshot: screenshots/experience/23510033.png
+2026-07-20 17:31:56,421 | INFO | Sending request to Gemini...
+2026-07-20 17:31:59,471 | INFO | Gemini response received.
+2026-07-20 17:31:59,472 | INFO | AI extraction completed successfully.
+2026-07-20 17:31:59,473 | INFO | AI extraction successful.
+2026-07-20 17:31:59,474 | INFO | Comparing AI data with Google Sheet...
+2026-07-20 17:31:59,474 | INFO | Comparison complete. 1 field(s) changed.
+2026-07-20 17:31:59,475 | INFO | AI DATA
+2026-07-20 17:31:59,475 | INFO | company        : 
+2026-07-20 17:31:59,475 | INFO | job_title      : 
+2026-07-20 17:31:59,476 | INFO | sector         : 
+2026-07-20 17:31:59,476 | INFO | city           : Alwar
+2026-07-20 17:31:59,477 | INFO | state          : Rajasthan
+2026-07-20 17:31:59,478 | INFO | country        : India
+2026-07-20 17:31:59,479 | INFO | start_date     : 
+2026-07-20 17:31:59,479 | INFO | CHANGES
+2026-07-20 17:31:59,480 | INFO | city
+2026-07-20 17:31:59,482 | INFO |     Old : ALVAR
+2026-07-20 17:31:59,486 | INFO |     New : Alwar
+2026-07-20 17:31:59,487 | INFO | Updating Google Sheet for: Dipak Kumar
+2026-07-20 17:32:00,631 | INFO | City: ALVAR -> Alwar
+2026-07-20 17:32:01,870 | INFO | Google Sheet updated successfully for Dipak Kumar
+2026-07-20 17:32:01,871 | INFO | Google Sheet updated (changes + Last Checked).
+2026-07-20 17:32:06,872 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:32:06,873 | INFO | [7/77] Processing Profile
+2026-07-20 17:32:06,874 | INFO | Name      : Mishra Gauravshankar Pramodkumar Sunita
+2026-07-20 17:32:06,874 | INFO | Roll No   : 23510039
+2026-07-20 17:32:06,875 | INFO | LinkedIn  : 0
+2026-07-20 17:32:06,875 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:32:06,875 | WARNING | Skipped - No LinkedIn profile.
+2026-07-20 17:32:11,877 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:32:11,879 | INFO | [8/77] Processing Profile
+2026-07-20 17:32:11,880 | INFO | Name      : Hritik
+2026-07-20 17:32:11,881 | INFO | Roll No   : 23510045
+2026-07-20 17:32:11,882 | INFO | LinkedIn  : 0
+2026-07-20 17:32:11,882 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:32:11,883 | WARNING | Skipped - No LinkedIn profile.
+2026-07-20 17:32:16,885 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:32:16,886 | INFO | [9/77] Processing Profile
+2026-07-20 17:32:16,886 | INFO | Name      : Savla Jainam Lakhamshi Sushila
+2026-07-20 17:32:16,886 | INFO | Roll No   : 23510046
+2026-07-20 17:32:16,887 | INFO | LinkedIn  : https://www.linkedin.com/in/jainam-savla-9a46b6157/
+2026-07-20 17:32:16,887 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:32:16,888 | INFO | Starting pipeline for: Savla Jainam Lakhamshi Sushila
+2026-07-20 17:32:16,888 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:32:16,888 | INFO | Opening profile: https://www.linkedin.com/in/jainam-savla-9a46b6157/
+2026-07-20 17:32:21,146 | INFO | Profile loaded.
+2026-07-20 17:32:22,192 | INFO | Top screenshot saved: screenshots/top/23510046.png
+2026-07-20 17:32:22,193 | INFO | Opening Experience page...
+2026-07-20 17:32:27,424 | INFO | Experience screenshot saved: screenshots/experience/23510046.png
+2026-07-20 17:32:27,425 | INFO | Profile screenshots captured successfully.
+2026-07-20 17:32:27,425 | INFO | Running AI extraction...
+2026-07-20 17:32:27,425 | INFO | Gemini Attempt 1/3
+2026-07-20 17:32:27,425 | INFO | Top Screenshot: screenshots/top/23510046.png
+2026-07-20 17:32:27,425 | INFO | Experience Screenshot: screenshots/experience/23510046.png
+2026-07-20 17:32:27,443 | INFO | Sending request to Gemini...
+2026-07-20 17:32:29,440 | INFO | Gemini response received.
+2026-07-20 17:32:29,440 | INFO | AI extraction completed successfully.
+2026-07-20 17:32:29,441 | INFO | AI extraction successful.
+2026-07-20 17:32:29,441 | INFO | Comparing AI data with Google Sheet...
+2026-07-20 17:32:29,441 | INFO | Comparison complete. 0 field(s) changed.
+2026-07-20 17:32:29,442 | INFO | AI DATA
+2026-07-20 17:32:29,442 | INFO | company        : Indian Institute of Technology Gandhinagar
+2026-07-20 17:32:29,442 | INFO | job_title      : Senior Student
+2026-07-20 17:32:29,442 | INFO | sector         : Education
+2026-07-20 17:32:29,442 | INFO | city           : Mumbai
+2026-07-20 17:32:29,442 | INFO | state          : Maharashtra
+2026-07-20 17:32:29,442 | INFO | country        : India
+2026-07-20 17:32:29,443 | INFO | start_date     : Dec 2024
+2026-07-20 17:32:29,443 | INFO | CHANGES
+2026-07-20 17:32:29,443 | INFO | No changes detected.
+2026-07-20 17:32:29,443 | INFO | Updating Google Sheet for: Savla Jainam Lakhamshi Sushila
+2026-07-20 17:32:30,790 | INFO | Google Sheet updated successfully for Savla Jainam Lakhamshi Sushila
+2026-07-20 17:32:30,790 | INFO | Last Checked updated.
+2026-07-20 17:32:35,791 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:32:35,791 | INFO | [10/77] Processing Profile
+2026-07-20 17:32:35,792 | INFO | Name      : Makvana Jaydeep Nanjibhai
+2026-07-20 17:32:35,792 | INFO | Roll No   : 23510049
+2026-07-20 17:32:35,792 | INFO | LinkedIn  : 0
+2026-07-20 17:32:35,793 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:32:35,793 | WARNING | Skipped - No LinkedIn profile.
+2026-07-20 17:32:40,794 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:32:40,794 | INFO | [11/77] Processing Profile
+2026-07-20 17:32:40,795 | INFO | Name      : Jitendra Vallabh
+2026-07-20 17:32:40,795 | INFO | Roll No   : 23510051
+2026-07-20 17:32:40,796 | INFO | LinkedIn  : https://www.linkedin.com/in/jitendra-vallabh-ba7aa9308/
+2026-07-20 17:32:40,796 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:32:40,796 | INFO | Starting pipeline for: Jitendra Vallabh
+2026-07-20 17:32:40,797 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:32:40,797 | INFO | Opening profile: https://www.linkedin.com/in/jitendra-vallabh-ba7aa9308/
+2026-07-20 17:32:45,778 | INFO | Profile loaded.
+2026-07-20 17:32:46,600 | INFO | Top screenshot saved: screenshots/top/23510051.png
+2026-07-20 17:32:46,600 | INFO | Opening Experience page...
+2026-07-20 17:32:51,896 | INFO | Experience screenshot saved: screenshots/experience/23510051.png
+2026-07-20 17:32:51,896 | INFO | Profile screenshots captured successfully.
+2026-07-20 17:32:51,897 | INFO | Running AI extraction...
+2026-07-20 17:32:51,897 | INFO | Gemini Attempt 1/3
+2026-07-20 17:32:51,897 | INFO | Top Screenshot: screenshots/top/23510051.png
+2026-07-20 17:32:51,897 | INFO | Experience Screenshot: screenshots/experience/23510051.png
+2026-07-20 17:32:51,919 | INFO | Sending request to Gemini...
+2026-07-20 17:32:54,505 | INFO | Gemini response received.
+2026-07-20 17:32:54,506 | INFO | AI extraction completed successfully.
+2026-07-20 17:32:54,508 | INFO | AI extraction successful.
+2026-07-20 17:32:54,508 | INFO | Comparing AI data with Google Sheet...
+2026-07-20 17:32:54,508 | INFO | Comparison complete. 1 field(s) changed.
+2026-07-20 17:32:54,508 | INFO | AI DATA
+2026-07-20 17:32:54,509 | INFO | company        : 
+2026-07-20 17:32:54,509 | INFO | job_title      : 
+2026-07-20 17:32:54,509 | INFO | sector         : 
+2026-07-20 17:32:54,509 | INFO | city           : Jaipur
+2026-07-20 17:32:54,509 | INFO | state          : Rajasthan
+2026-07-20 17:32:54,509 | INFO | country        : India
+2026-07-20 17:32:54,510 | INFO | start_date     : 
+2026-07-20 17:32:54,510 | INFO | CHANGES
+2026-07-20 17:32:54,510 | INFO | state
+2026-07-20 17:32:54,510 | INFO |     Old : Rajsthan
+2026-07-20 17:32:54,510 | INFO |     New : Rajasthan
+2026-07-20 17:32:54,510 | INFO | Updating Google Sheet for: Jitendra Vallabh
+2026-07-20 17:32:55,318 | INFO | State/ Province: Rajsthan -> Rajasthan
+2026-07-20 17:32:56,537 | INFO | Google Sheet updated successfully for Jitendra Vallabh
+2026-07-20 17:32:56,537 | INFO | Google Sheet updated (changes + Last Checked).
+2026-07-20 17:33:01,538 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:33:01,539 | INFO | [12/77] Processing Profile
+2026-07-20 17:33:01,539 | INFO | Name      : Kartikey Garkhal
+2026-07-20 17:33:01,540 | INFO | Roll No   : 23510053
+2026-07-20 17:33:01,540 | INFO | LinkedIn  : https://www.linkedin.com/in/kartikey-garkhal-4907822a0/
+2026-07-20 17:33:01,540 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:33:01,541 | INFO | Starting pipeline for: Kartikey Garkhal
+2026-07-20 17:33:01,541 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:33:01,541 | INFO | Opening profile: https://www.linkedin.com/in/kartikey-garkhal-4907822a0/
+2026-07-20 17:33:05,842 | INFO | Profile loaded.
+2026-07-20 17:33:06,869 | INFO | Top screenshot saved: screenshots/top/23510053.png
+2026-07-20 17:33:06,869 | INFO | Opening Experience page...
+2026-07-20 17:33:11,858 | INFO | Experience screenshot saved: screenshots/experience/23510053.png
+2026-07-20 17:33:11,858 | INFO | Profile screenshots captured successfully.
+2026-07-20 17:33:11,859 | INFO | Running AI extraction...
+2026-07-20 17:33:11,859 | INFO | Gemini Attempt 1/3
+2026-07-20 17:33:11,859 | INFO | Top Screenshot: screenshots/top/23510053.png
+2026-07-20 17:33:11,859 | INFO | Experience Screenshot: screenshots/experience/23510053.png
+2026-07-20 17:33:11,880 | INFO | Sending request to Gemini...
+2026-07-20 17:33:14,849 | INFO | Gemini response received.
+2026-07-20 17:33:14,849 | INFO | AI extraction completed successfully.
+2026-07-20 17:33:14,850 | INFO | AI extraction successful.
+2026-07-20 17:33:14,850 | INFO | Comparing AI data with Google Sheet...
+2026-07-20 17:33:14,850 | INFO | Comparison complete. 0 field(s) changed.
+2026-07-20 17:33:14,851 | INFO | AI DATA
+2026-07-20 17:33:14,851 | INFO | company        : 
+2026-07-20 17:33:14,851 | INFO | job_title      : 
+2026-07-20 17:33:14,851 | INFO | sector         : 
+2026-07-20 17:33:14,851 | INFO | city           : 
+2026-07-20 17:33:14,851 | INFO | state          : 
+2026-07-20 17:33:14,851 | INFO | country        : 
+2026-07-20 17:33:14,851 | INFO | start_date     : 
+2026-07-20 17:33:14,851 | INFO | CHANGES
+2026-07-20 17:33:14,851 | INFO | No changes detected.
+2026-07-20 17:33:14,851 | INFO | Updating Google Sheet for: Kartikey Garkhal
+2026-07-20 17:33:16,230 | INFO | Google Sheet updated successfully for Kartikey Garkhal
+2026-07-20 17:33:16,230 | INFO | Last Checked updated.
+2026-07-20 17:33:21,231 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:33:21,232 | INFO | [13/77] Processing Profile
+2026-07-20 17:33:21,232 | INFO | Name      : Mohit Kumar
+2026-07-20 17:33:21,232 | INFO | Roll No   : 23510070
+2026-07-20 17:33:21,233 | INFO | LinkedIn  : https://www.linkedin.com/in/mohit-kumar-3307951a5?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
+2026-07-20 17:33:21,233 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:33:21,233 | INFO | Starting pipeline for: Mohit Kumar
+2026-07-20 17:33:21,233 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:33:21,233 | INFO | Opening profile: https://www.linkedin.com/in/mohit-kumar-3307951a5
+2026-07-20 17:33:25,510 | INFO | Profile loaded.
+2026-07-20 17:33:26,530 | INFO | Top screenshot saved: screenshots/top/23510070.png
+2026-07-20 17:33:26,530 | INFO | Opening Experience page...
+2026-07-20 17:33:31,660 | INFO | Experience screenshot saved: screenshots/experience/23510070.png
+2026-07-20 17:33:31,660 | INFO | Profile screenshots captured successfully.
+2026-07-20 17:33:31,660 | INFO | Running AI extraction...
+2026-07-20 17:33:31,660 | INFO | Gemini Attempt 1/3
+2026-07-20 17:33:31,661 | INFO | Top Screenshot: screenshots/top/23510070.png
+2026-07-20 17:33:31,661 | INFO | Experience Screenshot: screenshots/experience/23510070.png
+2026-07-20 17:33:31,684 | INFO | Sending request to Gemini...
+2026-07-20 17:33:34,113 | INFO | Gemini response received.
+2026-07-20 17:33:34,114 | INFO | AI extraction completed successfully.
+2026-07-20 17:33:34,115 | INFO | AI extraction successful.
+2026-07-20 17:33:34,115 | INFO | Comparing AI data with Google Sheet...
+2026-07-20 17:33:34,116 | INFO | Comparison complete. 1 field(s) changed.
+2026-07-20 17:33:34,116 | INFO | AI DATA
+2026-07-20 17:33:34,116 | INFO | company        : 
+2026-07-20 17:33:34,116 | INFO | job_title      : 
+2026-07-20 17:33:34,116 | INFO | sector         : 
+2026-07-20 17:33:34,116 | INFO | city           : Hanumangarh
+2026-07-20 17:33:34,117 | INFO | state          : Rajasthan
+2026-07-20 17:33:34,117 | INFO | country        : India
+2026-07-20 17:33:34,117 | INFO | start_date     : 
+2026-07-20 17:33:34,117 | INFO | CHANGES
+2026-07-20 17:33:34,117 | INFO | city
+2026-07-20 17:33:34,117 | INFO |     Old : HANUMAN GARH
+2026-07-20 17:33:34,118 | INFO |     New : Hanumangarh
+2026-07-20 17:33:34,118 | INFO | Updating Google Sheet for: Mohit Kumar
+2026-07-20 17:33:34,972 | INFO | City: HANUMAN GARH -> Hanumangarh
+2026-07-20 17:33:36,200 | INFO | Google Sheet updated successfully for Mohit Kumar
+2026-07-20 17:33:36,200 | INFO | Google Sheet updated (changes + Last Checked).
+2026-07-20 17:33:41,201 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:33:41,202 | INFO | [14/77] Processing Profile
+2026-07-20 17:33:41,202 | INFO | Name      : Pranav S S
+2026-07-20 17:33:41,202 | INFO | Roll No   : 23510082
+2026-07-20 17:33:41,203 | INFO | LinkedIn  : https://www.linkedin.com/in/pranavss02/
+2026-07-20 17:33:41,203 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:33:41,203 | INFO | Starting pipeline for: Pranav S S
+2026-07-20 17:33:41,203 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:33:41,203 | INFO | Opening profile: https://www.linkedin.com/in/pranavss02/
+2026-07-20 17:33:45,602 | INFO | Profile loaded.
+2026-07-20 17:33:46,800 | INFO | Top screenshot saved: screenshots/top/23510082.png
+2026-07-20 17:33:46,800 | INFO | Opening Experience page...
+2026-07-20 17:33:53,135 | INFO | Experience screenshot saved: screenshots/experience/23510082.png
+2026-07-20 17:33:53,136 | INFO | Profile screenshots captured successfully.
+2026-07-20 17:33:53,136 | INFO | Running AI extraction...
+2026-07-20 17:33:53,136 | INFO | Gemini Attempt 1/3
+2026-07-20 17:33:53,136 | INFO | Top Screenshot: screenshots/top/23510082.png
+2026-07-20 17:33:53,136 | INFO | Experience Screenshot: screenshots/experience/23510082.png
+2026-07-20 17:33:53,153 | INFO | Sending request to Gemini...
+2026-07-20 17:33:55,304 | INFO | Gemini response received.
+2026-07-20 17:33:55,304 | INFO | AI extraction completed successfully.
+2026-07-20 17:33:55,306 | INFO | AI extraction successful.
+2026-07-20 17:33:55,306 | INFO | Comparing AI data with Google Sheet...
+2026-07-20 17:33:55,306 | INFO | Comparison complete. 0 field(s) changed.
+2026-07-20 17:33:55,306 | INFO | AI DATA
+2026-07-20 17:33:55,306 | INFO | company        : 
+2026-07-20 17:33:55,306 | INFO | job_title      : 
+2026-07-20 17:33:55,307 | INFO | sector         : 
+2026-07-20 17:33:55,307 | INFO | city           : Gandhinagar
+2026-07-20 17:33:55,307 | INFO | state          : Gujarat
+2026-07-20 17:33:55,307 | INFO | country        : India
+2026-07-20 17:33:55,308 | INFO | start_date     : 
+2026-07-20 17:33:55,308 | INFO | CHANGES
+2026-07-20 17:33:55,308 | INFO | No changes detected.
+2026-07-20 17:33:55,308 | INFO | Updating Google Sheet for: Pranav S S
+2026-07-20 17:33:56,556 | INFO | Google Sheet updated successfully for Pranav S S
+2026-07-20 17:33:56,556 | INFO | Last Checked updated.
+2026-07-20 17:34:01,557 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:34:01,558 | INFO | [15/77] Processing Profile
+2026-07-20 17:34:01,558 | INFO | Name      : Pritam
+2026-07-20 17:34:01,558 | INFO | Roll No   : 23510087
+2026-07-20 17:34:01,558 | INFO | LinkedIn  : 0
+2026-07-20 17:34:01,559 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:34:01,559 | WARNING | Skipped - No LinkedIn profile.
+2026-07-20 17:34:06,560 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:34:06,562 | INFO | [16/77] Processing Profile
+2026-07-20 17:34:06,563 | INFO | Name      : Rishabh Khatri
+2026-07-20 17:34:06,563 | INFO | Roll No   : 23510095
+2026-07-20 17:34:06,563 | INFO | LinkedIn  : https://www.linkedin.com/in/rishabh-khatri-705728309/
+2026-07-20 17:34:06,564 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:34:06,564 | INFO | Starting pipeline for: Rishabh Khatri
+2026-07-20 17:34:06,565 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:34:06,565 | INFO | Opening profile: https://www.linkedin.com/in/rishabh-khatri-705728309/
+2026-07-20 17:34:11,369 | INFO | Profile loaded.
+2026-07-20 17:34:12,882 | INFO | Top screenshot saved: screenshots/top/23510095.png
+2026-07-20 17:34:12,882 | INFO | Opening Experience page...
+2026-07-20 17:34:18,415 | INFO | Experience screenshot saved: screenshots/experience/23510095.png
+2026-07-20 17:34:18,415 | INFO | Profile screenshots captured successfully.
+2026-07-20 17:34:18,416 | INFO | Running AI extraction...
+2026-07-20 17:34:18,416 | INFO | Gemini Attempt 1/3
+2026-07-20 17:34:18,416 | INFO | Top Screenshot: screenshots/top/23510095.png
+2026-07-20 17:34:18,416 | INFO | Experience Screenshot: screenshots/experience/23510095.png
+2026-07-20 17:34:18,438 | INFO | Sending request to Gemini...
+2026-07-20 17:34:20,924 | INFO | Gemini response received.
+2026-07-20 17:34:20,925 | INFO | AI extraction completed successfully.
+2026-07-20 17:34:20,925 | INFO | AI extraction successful.
+2026-07-20 17:34:20,925 | INFO | Comparing AI data with Google Sheet...
+2026-07-20 17:34:20,926 | INFO | Comparison complete. 0 field(s) changed.
+2026-07-20 17:34:20,926 | INFO | AI DATA
+2026-07-20 17:34:20,926 | INFO | company        : 
+2026-07-20 17:34:20,926 | INFO | job_title      : 
+2026-07-20 17:34:20,926 | INFO | sector         : 
+2026-07-20 17:34:20,926 | INFO | city           : 
+2026-07-20 17:34:20,926 | INFO | state          : 
+2026-07-20 17:34:20,926 | INFO | country        : 
+2026-07-20 17:34:20,926 | INFO | start_date     : 
+2026-07-20 17:34:20,926 | INFO | CHANGES
+2026-07-20 17:34:20,926 | INFO | No changes detected.
+2026-07-20 17:34:20,926 | INFO | Updating Google Sheet for: Rishabh Khatri
+2026-07-20 17:34:22,397 | INFO | Google Sheet updated successfully for Rishabh Khatri
+2026-07-20 17:34:22,397 | INFO | Last Checked updated.
+2026-07-20 17:34:27,398 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:34:27,399 | INFO | [17/77] Processing Profile
+2026-07-20 17:34:27,399 | INFO | Name      : Ritish Verma
+2026-07-20 17:34:27,399 | INFO | Roll No   : 23510096
+2026-07-20 17:34:27,400 | INFO | LinkedIn  : https://www.linkedin.com/in/ritish-verma-36762329a?utm_source=share_via&utm_content=profile&utm_medium=member_android
+2026-07-20 17:34:27,400 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:34:27,400 | INFO | Starting pipeline for: Ritish Verma
+2026-07-20 17:34:27,400 | INFO | Capturing LinkedIn screenshots...
+2026-07-20 17:34:27,400 | INFO | Opening profile: https://www.linkedin.com/in/ritish-verma-36762329a
+2026-07-20 17:34:32,316 | INFO | Profile loaded.
+2026-07-20 17:34:33,588 | INFO | Top screenshot saved: screenshots/top/23510096.png
+2026-07-20 17:34:33,588 | INFO | Opening Experience page...
+2026-07-20 17:34:38,748 | INFO | Experience screenshot saved: screenshots/experience/23510096.png
+2026-07-20 17:34:38,749 | INFO | Profile screenshots captured successfully.
+2026-07-20 17:34:38,749 | INFO | Running AI extraction...
+2026-07-20 17:34:38,749 | INFO | Gemini Attempt 1/3
+2026-07-20 17:34:38,749 | INFO | Top Screenshot: screenshots/top/23510096.png
+2026-07-20 17:34:38,749 | INFO | Experience Screenshot: screenshots/experience/23510096.png
+2026-07-20 17:34:38,774 | INFO | Sending request to Gemini...
+2026-07-20 17:34:42,043 | INFO | Gemini response received.
+2026-07-20 17:34:42,044 | INFO | AI extraction completed successfully.
+2026-07-20 17:34:42,045 | INFO | AI extraction successful.
+2026-07-20 17:34:42,046 | INFO | Comparing AI data with Google Sheet...
+2026-07-20 17:34:42,046 | INFO | Comparison complete. 3 field(s) changed.
+2026-07-20 17:34:42,046 | INFO | AI DATA
+2026-07-20 17:34:42,046 | INFO | company        : ETH Zürich
+2026-07-20 17:34:42,046 | INFO | job_title      : Master Thesis Project
+2026-07-20 17:34:42,047 | INFO | sector         : Research
+2026-07-20 17:34:42,047 | INFO | city           : Zurich
+2026-07-20 17:34:42,047 | INFO | state          : Zurich
+2026-07-20 17:34:42,047 | INFO | country        : Switzerland
+2026-07-20 17:34:42,047 | INFO | start_date     : Apr 2026
+2026-07-20 17:34:42,047 | INFO | CHANGES
+2026-07-20 17:34:42,047 | INFO | city
+2026-07-20 17:34:42,047 | INFO |     Old : PARIS
+2026-07-20 17:34:42,047 | INFO |     New : Zurich
+2026-07-20 17:34:42,047 | INFO | state
+2026-07-20 17:34:42,047 | INFO |     Old : FRANCE
+2026-07-20 17:34:42,047 | INFO |     New : Zurich
+2026-07-20 17:34:42,047 | INFO | country
+2026-07-20 17:34:42,048 | INFO |     Old : INDIA
+2026-07-20 17:34:42,048 | INFO |     New : Switzerland
+2026-07-20 17:34:42,048 | INFO | Updating Google Sheet for: Ritish Verma
+2026-07-20 17:34:42,927 | INFO | City: PARIS -> Zurich
+2026-07-20 17:34:43,319 | INFO | State/ Province: FRANCE -> Zurich
+2026-07-20 17:34:43,709 | INFO | Country: INDIA -> Switzerland
+2026-07-20 17:34:45,061 | INFO | Google Sheet updated successfully for Ritish Verma
+2026-07-20 17:34:45,062 | INFO | Google Sheet updated (changes + Last Checked).
+2026-07-20 17:34:50,062 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:34:50,063 | INFO | [18/77] Processing Profile
+2026-07-20 17:34:50,063 | INFO | Name      : Rudraksh Verma
+2026-07-20 17:34:50,064 | INFO | Roll No   : 23510097
+2026-07-20 17:34:50,064 | INFO | LinkedIn  : 0
+2026-07-20 17:34:50,064 | INFO | --------------------------------------------------------------------------------
+2026-07-20 17:34:50,065 | WARNING | Skipped - No LinkedIn profile.
+2026-07-20 17:34:54,383 | INFO | Shutting down pipeline...
+2026-07-20 17:34:54,383 | INFO | Closing browser...

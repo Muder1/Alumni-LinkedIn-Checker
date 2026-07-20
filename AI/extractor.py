@@ -2,20 +2,14 @@ from PIL import Image
 from google import genai
 from pydantic import BaseModel, Field
 from typing import Optional
-import logging
-
 
 from config import GEMINI_API_KEY, AI_MODEL
 from AI.prompts import EXTRACTION_PROMPT
+from logger import logger
+
 
 client = genai.Client(api_key=GEMINI_API_KEY)
 
-logging.basicConfig(
-    level=logging.INFO,
-    format="%(asctime)s %(levelname)s %(message)s"
-)
-
-logger = logging.getLogger(__name__)
 
 class LinkedInInfo(BaseModel):
 
@@ -59,11 +53,12 @@ def extract_profile(top_image, experience_image):
 
     try:
 
-        logger.info("Opening images...")
+        logger.info(f"Top Screenshot: {top_image}")
+        logger.info(f"Experience Screenshot: {experience_image}")
 
         with Image.open(top_image) as top, Image.open(experience_image) as experience:
 
-            logger.info("Calling Gemini...")
+            logger.info("Sending request to Gemini...")
 
             response = client.models.generate_content(
                 model=AI_MODEL,
@@ -79,17 +74,19 @@ def extract_profile(top_image, experience_image):
                 }
             )
 
-            logger.info("Gemini responded!")
+            logger.info("Gemini response received.")
 
             data = response.parsed.model_dump()
+
+            logger.info("AI extraction completed successfully.")
 
             return {
                 key: (value if value is not None else "")
                 for key, value in data.items()
             }
 
-    except Exception as e:
+    except Exception:
 
-        logger.exception(f"Gemini Error: {e}")
+        logger.exception("Gemini extraction failed.")
 
         return None

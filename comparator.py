@@ -1,6 +1,5 @@
 import re
 from typing import Dict
-from location_validator import validate_location
 
 
 def normalize(value):
@@ -31,43 +30,16 @@ FIELDS = [
 ]
 
 
-LOCATION_FIELDS = {"city", "state", "country"}
-
-
 def compare(old_data: Dict, new_data: Dict):
 
     changes = {}
-
-    # -----------------------------------------
-    # Validate AI location once
-    # -----------------------------------------
-
-    location_valid = True
-
-    city = new_data.get("city", "")
-    state = new_data.get("state", "")
-    country = new_data.get("country", "")
-
-    # Only validate if AI is attempting to change location
-    if any(normalize(x) for x in [city, state, country]):
-
-        location_valid = validate_location(city, state, country)
-
-    # -----------------------------------------
-    # Compare fields
-    # -----------------------------------------
 
     for field in FIELDS:
 
         old = old_data.get(field)
         new = new_data.get(field)
 
-        # Never overwrite populated sheet with blank AI
         if normalize(new) == "":
-            continue
-
-        # Ignore invalid location completely
-        if field in LOCATION_FIELDS and not location_valid:
             continue
 
         if normalize(old) != normalize(new):

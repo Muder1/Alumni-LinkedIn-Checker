@@ -1,7 +1,8 @@
 from scraper import LinkedInScraper
 from AI.extractor import extract_profile
 from comparator import compare
-import traceback
+from logger import logger
+
 import time
 
 
@@ -14,40 +15,68 @@ class Pipeline:
 
     def process_profile(self, profile):
 
-        print(f"\nProcessing : {profile['Name of the Alumni']}")
+        logger.info(
+            f"Starting pipeline for: {profile['Name of the Alumni']}"
+        )
 
         try:
 
-            if "?" in profile["Linkedin"]:
-                linkedin_id = profile["Linkedin"].split("?")[0]
-            else:
-                linkedin_id = profile["Linkedin"]
+            linkedin_id = str(profile["Linkedin"]).split("?")[0].strip()
+
+            logger.info("Capturing LinkedIn screenshots...")
 
             top_image, experience_image = self.scraper.capture_profile(
                 profile["Roll No"],
                 linkedin_id
             )
 
+            if top_image is None or experience_image is None:
+
+                logger.error("Failed to capture screenshots.")
+
+                return None
+
+            logger.info("Running AI extraction...")
+
             ai_data = None
 
             for attempt in range(3):
+
+                logger.info(f"Gemini Attempt {attempt + 1}/3")
+
                 try:
-                    ai_data = extract_profile(top_image, experience_image)
+
+                    ai_data = extract_profile(
+                        top_image,
+                        experience_image
+                    )
 
                     if ai_data is not None:
+
+                        logger.info("AI extraction successful.")
+
                         break
 
-                    print(f"Gemini returned no data. Retrying ({attempt + 1}/3)...")
+                    logger.warning(
+                        f"Gemini returned no data (Attempt {attempt + 1}/3)"
+                    )
 
-                except Exception as e:
-                    print(f"Gemini attempt {attempt + 1}/3 failed: {e}")
+                except Exception:
+
+                    logger.exception(
+                        f"Gemini attempt {attempt + 1}/3 failed."
+                    )
 
                 if attempt < 2:
                     time.sleep(5)
 
             if ai_data is None:
-                print("Gemini failed after 3 attempts.")
+
+                logger.error("Gemini failed after 3 attempts.")
+
                 return None
+
+            logger.info("Comparing AI data with Google Sheet...")
 
             sheet_data = {
 
@@ -69,18 +98,34 @@ class Pipeline:
 
             changes = compare(sheet_data, ai_data)
 
+            logger.info(
+                f"Comparison complete. {len(changes)} field(s) changed."
+            )
+
             return {
+
                 "row": profile["row"],
+
                 "roll_no": profile["Roll No"],
+
                 "changes": changes,
+
                 "ai_data": ai_data
+
             }
 
         except Exception:
 
-            traceback.print_exc()
+            logger.exception(
+                f"Pipeline failed for {profile['Name of the Alumni']}"
+            )
+
             return None
 
     def close(self):
 
+        logger.info("Shutting down pipeline...")
+
         self.scraper.close()
+
+        logger.info("Pipeline shutdown complete.")
