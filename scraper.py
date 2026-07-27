@@ -3,9 +3,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 from logger import logger
-
-
-PROFILE_PATH = "browser_profile"
+from config import PROFILE_PATH
 
 Path("screenshots/top").mkdir(parents=True, exist_ok=True)
 Path("screenshots/experience").mkdir(parents=True, exist_ok=True)

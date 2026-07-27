@@ -1,7 +1,5 @@
 from playwright.sync_api import sync_playwright
-
-PROFILE_PATH = "browser_profile"
-
+from config import PROFILE_PATH
 
 def create_session():
     with sync_playwright() as p:
@@ -22,3 +20,5 @@ def create_session():
         input()
 
         context.close()
+        
+create_session()

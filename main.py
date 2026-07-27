@@ -1,6 +1,7 @@
 from datetime import datetime
+from startup_validation import validate_startup
 import time
-from config import BATCH_SIZE
+from config import BATCH_SIZE, AUTO_UPDATE
 from scheduler import (
     should_run_today,
     get_next_index,
@@ -13,11 +14,12 @@ from scheduler import (
 
 from sheets import get_profiles, update_profile
 from pipeline import Pipeline
-from config import AUTO_UPDATE
 from logger import logger
 
 
 def main():
+
+    validate_startup()
 
     if not should_run_today():
         logger.info("Today's quota has already been completed.")

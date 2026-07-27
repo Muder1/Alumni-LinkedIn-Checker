@@ -1,4 +1,5 @@
 import json
+import os
 from pathlib import Path
 from datetime import date
 from config import BATCH_SIZE
@@ -30,9 +31,10 @@ def load_state():
 
 def save_state(state):
 
-    with open(STATE_FILE, "w") as f:
-        json.dump(state, f, indent=4)
+    with open(STATE_FILE.with_suffix(".tmp"), "w") as f:
+        json.dump(state, f)
 
+    os.replace(STATE_FILE.with_suffix(".tmp"), STATE_FILE)
 
 def should_run_today():
 
