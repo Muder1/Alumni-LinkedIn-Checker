@@ -22,7 +22,8 @@ credentials = Credentials.from_service_account_file(
 
 client = gspread.authorize(credentials)
 
-sheet = client.open(SHEET_NAME).sheet1
+spreadsheet = client.open(SHEET_NAME)
+sheet = spreadsheet.worksheet("Sheet2")
 
 
 def get_profiles():
