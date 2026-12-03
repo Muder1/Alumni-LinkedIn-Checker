@@ -1,15 +1,15 @@
-from AI.extractor import extract_profile
+from AI.extractor import extract_experience, extract_education
 
-data = extract_profile(
-    "screenshots/top/5.png",
-    "screenshots/experience/5.png"
+experience = extract_experience(
+    "screenshots/experience/test.png"
 )
 
-if data:
-    print("\n===== Extracted Data =====\n")
+education = extract_education(
+    "screenshots/education/test.png"
+)
 
-    for key, value in data.items():
-        print(f"{key:12}: {value}")
+print("\nEXPERIENCE:")
+print(experience)
 
-else:
-    print("Extraction failed.")
+print("\nEDUCATION:")
+print(education)
